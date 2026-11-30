@@ -1,0 +1,290 @@
+{
+  "id": "spicy-chicken-caesar-wraps-738e",
+  "title": "Spicy Chicken Caesar Wraps",
+  "summary": "Crunchy spicy fried chicken, creamy Caesar and fries rolled into a crispy toasted wrap.",
+  "servings": 4,
+  "total_minutes": 100,
+  "active_minutes": 60,
+  "difficulty": "Moderate",
+  "difficulty_reason": "Breading and frying chicken, a homemade dressing, and a tight wrap fold.",
+  "meal": [
+    "dinner",
+    "lunch"
+  ],
+  "cuisine": "American",
+  "protein": "chicken",
+  "cravings": [
+    "crispy",
+    "spicy",
+    "saucy",
+    "comfort"
+  ],
+  "ingredients": [
+    {
+      "item": "chicken breast",
+      "line": "500 g (about 1 lb) chicken breast, sliced into strips",
+      "group": "Chicken",
+      "aisle": "meat & seafood",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "cayenne pepper",
+      "line": "1 tsp cayenne pepper",
+      "group": "Chicken",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "black pepper",
+      "line": "1 tsp black pepper",
+      "group": "Chicken",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "onion powder",
+      "line": "1 tsp onion powder",
+      "group": "Chicken",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "garlic powder",
+      "line": "1 tsp garlic powder",
+      "group": "Chicken",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "red pepper flakes",
+      "line": "1 tsp red chilli flakes",
+      "group": "Chicken",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "dried parsley",
+      "line": "1 tsp dried parsley",
+      "group": "Chicken",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "oil",
+      "line": "3 tbsp oil",
+      "group": "Chicken",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "flour",
+      "line": "2 cups plain flour",
+      "group": "Coating",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "panko",
+      "line": "1 cup panko breadcrumbs",
+      "group": "Coating",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "dried parsley",
+      "line": "1 tbsp dried parsley",
+      "group": "Coating",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "eggs",
+      "line": "2 eggs",
+      "group": "Coating",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "water",
+      "line": "3/4 cup water",
+      "group": "Coating",
+      "aisle": "other",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "mayonnaise",
+      "line": "2 cups mayonnaise",
+      "group": "Caesar dressing",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "mustard",
+      "line": "2 tbsp mustard sauce",
+      "group": "Caesar dressing",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "garlic",
+      "line": "2-3 cloves garlic, minced",
+      "group": "Caesar dressing",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "soy sauce",
+      "line": "1 tsp soy sauce",
+      "group": "Caesar dressing",
+      "aisle": "international",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "smoked paprika",
+      "line": "1 tsp smoked paprika",
+      "group": "Caesar dressing",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "black pepper",
+      "line": "1/2 tsp black pepper",
+      "group": "Caesar dressing",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "garlic powder",
+      "line": "1/2 tsp garlic powder",
+      "group": "Caesar dressing",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "salt",
+      "line": "A pinch of salt",
+      "group": "Caesar dressing",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "parmesan",
+      "line": "1/2 cup grated parmesan",
+      "group": "Caesar dressing",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "olive oil",
+      "line": "2 tbsp olive oil",
+      "group": "Caesar dressing",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "water",
+      "line": "1/3 cup water, or more as needed",
+      "group": "Caesar dressing",
+      "aisle": "other",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "tortillas",
+      "line": "4 large tortillas",
+      "group": "Wraps",
+      "aisle": "bakery",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "lettuce",
+      "line": "1 head lettuce, shredded",
+      "group": "Wraps",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "french fries",
+      "line": "Fries, cooked",
+      "group": "Wraps",
+      "aisle": "frozen",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "parmesan",
+      "line": "Extra parmesan",
+      "group": "Wraps",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "oil",
+      "line": "3 tbsp oil, for toasting",
+      "group": "Wraps",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    }
+  ],
+  "steps": [
+    "Mix the chicken seasonings with the 3 tbsp oil, coat the chicken, and marinate at least 30 minutes.",
+    "Whisk the flour with the same seasonings in one dish. Whisk the eggs and 3/4 cup water in another. Mix the panko with 1 tbsp dried parsley in a third.",
+    "Dip each piece of chicken in the flour, then the egg mixture, then the panko.",
+    "Fry over medium heat for about 8 minutes, turning, until golden and cooked through. Drain.",
+    "Mix all the Caesar dressing ingredients, adding water gradually until smooth and creamy.",
+    "Set some dressing aside for dipping and toss the rest with the lettuce.",
+    "Spread dressing on a tortilla, then add dressed lettuce, crispy chicken, more dressing, parmesan and fries.",
+    "Fold the wrap tightly.",
+    "Heat 3 tbsp oil in a pan over medium-low heat and toast the wraps about 2 minutes per side until golden and crispy."
+  ],
+  "equipment": [],
+  "tips": [
+    "Add the dressing water gradually so it stays thick enough to cling.",
+    "Wrap tightly so the fries and chicken stay put when toasting."
+  ],
+  "completeness": "partial",
+  "missing": "Tortilla, lettuce and fries amounts weren't given; the 4-wrap count is a guess.",
+  "source_notes": "Ingredients and method from the caption; the voiceover was only music.",
+  "needs_details": false,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPNHH7fQS/",
+    "canonical_url": "https://tiktok.com/@zoyacooks7/video/7711802453221575969",
+    "platform": "tiktok",
+    "author": "@zoyacooks7",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-11-30T20:07:22Z",
+  "updated_at": "2026-11-30T20:07:22Z",
+  "issues": [
+    53
+  ]
+}

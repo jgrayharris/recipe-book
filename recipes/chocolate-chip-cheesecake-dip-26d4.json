@@ -1,0 +1,108 @@
+{
+  "id": "chocolate-chip-cheesecake-dip-26d4",
+  "title": "Chocolate Chip Cheesecake Dip",
+  "summary": "Creamy, sweet cream cheese dip loaded with mini chips; perfect with teddy grahams at holidays.",
+  "servings": 12,
+  "total_minutes": 70,
+  "active_minutes": 10,
+  "difficulty": "Easy",
+  "difficulty_reason": "Beat everything in one bowl and chill.",
+  "meal": [
+    "dessert",
+    "snack"
+  ],
+  "cuisine": "American",
+  "protein": "none",
+  "cravings": [
+    "sweet",
+    "comfort"
+  ],
+  "ingredients": [
+    {
+      "item": "cream cheese",
+      "line": "8 oz cream cheese, softened",
+      "group": "",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "butter",
+      "line": "1/2 cup butter, softened",
+      "group": "",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "powdered sugar",
+      "line": "3/4 cup powdered sugar",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "brown sugar",
+      "line": "2 tbsp brown sugar",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "vanilla extract",
+      "line": "1 tsp vanilla extract",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "mini chocolate chips",
+      "line": "6 oz mini chocolate chips",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "teddy grahams",
+      "line": "Mini teddy graham cookies, for dipping",
+      "group": "To serve",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    }
+  ],
+  "steps": [
+    "Beat the softened cream cheese and butter together until smooth.",
+    "Beat in the powdered sugar, brown sugar and vanilla.",
+    "Fold in the mini chocolate chips.",
+    "Chill at least 1 hour.",
+    "Serve cold with mini teddy grahams for dipping."
+  ],
+  "equipment": [],
+  "tips": [
+    "Let the cream cheese and butter soften fully so the dip is lump-free.",
+    "The creator's mom used solid chocolate teddy grahams; chocolate chip ones also work."
+  ],
+  "completeness": "complete",
+  "missing": "",
+  "source_notes": "Ingredients and steps from the caption (the creator's mom's recipe); chill time estimated. The creator doubled it.",
+  "needs_details": false,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPNH9xauf/",
+    "canonical_url": "https://tiktok.com/@alyssamaffeo/video/7713359011076132110",
+    "platform": "tiktok",
+    "author": "@alyssamaffeo",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-11-30T20:07:23Z",
+  "updated_at": "2026-11-30T20:07:23Z",
+  "issues": [
+    55
+  ]
+}

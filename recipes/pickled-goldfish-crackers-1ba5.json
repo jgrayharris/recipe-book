@@ -1,0 +1,86 @@
+{
+  "id": "pickled-goldfish-crackers-1ba5",
+  "title": "Pickled Goldfish Crackers",
+  "summary": "Tangy, spicy, ranch-flavored cheddar Goldfish baked crisp; an addictive game-day snack.",
+  "servings": 8,
+  "total_minutes": 75,
+  "active_minutes": 10,
+  "difficulty": "Easy",
+  "difficulty_reason": "Toss, soak, and bake on a sheet pan.",
+  "meal": [
+    "snack"
+  ],
+  "cuisine": "American",
+  "protein": "none",
+  "cravings": [
+    "crispy",
+    "zesty",
+    "spicy",
+    "cheesy"
+  ],
+  "ingredients": [
+    {
+      "item": "goldfish crackers",
+      "line": "1 large carton (about 30 oz) cheddar Goldfish crackers",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "pickle juice",
+      "line": "1/2 cup hot dill pickle juice",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "ranch seasoning",
+      "line": "1 packet (1 oz) ranch seasoning mix",
+      "group": "",
+      "aisle": "spices",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "paprika",
+      "line": "1 tsp paprika",
+      "group": "",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": true
+    }
+  ],
+  "steps": [
+    "Heat the oven to 250°F and line a sheet pan or two with parchment.",
+    "Pour the cheddar Goldfish into a large bowl.",
+    "Pour the pickle juice over the crackers and stir gently to coat.",
+    "Sprinkle on the ranch seasoning and the paprika, then stir until evenly coated.",
+    "Spread the crackers in an even layer on the lined pans.",
+    "Bake about 45 to 60 minutes, stirring once or twice, until dry and crisp.",
+    "Cool completely on the pan, then serve."
+  ],
+  "equipment": [],
+  "tips": [
+    "Stir gently so the crackers don't break up when coated."
+  ],
+  "completeness": "thin",
+  "missing": "The caption gave no recipe; the amounts, oven temperature and bake time are reconstructed from the video. Paste in the creator's details if you can.",
+  "source_notes": "Method and ingredients inferred from video frames (pickle juice, ranch packet, red spice); no caption recipe or voiceover.",
+  "needs_details": true,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPNH9Q7DR/",
+    "canonical_url": "https://tiktok.com/@jeffandlaurenshow/video/7704551818927410446",
+    "platform": "tiktok",
+    "author": "@jeffandlaurenshow",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-11-30T20:07:23Z",
+  "updated_at": "2026-11-30T20:07:23Z",
+  "issues": [
+    54
+  ]
+}

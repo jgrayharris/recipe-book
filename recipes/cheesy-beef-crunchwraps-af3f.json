@@ -1,0 +1,179 @@
+{
+  "id": "cheesy-beef-crunchwraps-af3f",
+  "title": "Cheesy Beef Crunchwraps",
+  "summary": "Spiced beef-stuffed wraps crisped in a golden melted cheese crust; great with fries.",
+  "servings": 8,
+  "total_minutes": 60,
+  "active_minutes": 45,
+  "difficulty": "Moderate",
+  "difficulty_reason": "Folding tight packages and crisping each in melted cheese needs some timing.",
+  "meal": [
+    "dinner"
+  ],
+  "cuisine": "Mexican",
+  "protein": "beef",
+  "cravings": [
+    "cheesy",
+    "crispy",
+    "hearty",
+    "comfort"
+  ],
+  "ingredients": [
+    {
+      "item": "olive oil",
+      "line": "1 1/2 tbsp olive oil",
+      "group": "Beef filling",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "ground beef",
+      "line": "1 lb ground beef",
+      "group": "Beef filling",
+      "aisle": "meat & seafood",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "paprika",
+      "line": "1 2/3 tsp paprika",
+      "group": "Beef filling",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "garlic powder",
+      "line": "1 tsp garlic powder",
+      "group": "Beef filling",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "cayenne pepper",
+      "line": "1 tsp cayenne pepper",
+      "group": "Beef filling",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "black pepper",
+      "line": "1/3 tsp black pepper",
+      "group": "Beef filling",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "beef bouillon",
+      "line": "1/2 beef bouillon cube",
+      "group": "Beef filling",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "green bell pepper",
+      "line": "1/3 cup diced green bell pepper",
+      "group": "Beef filling",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "onion",
+      "line": "1 small yellow onion, finely diced",
+      "group": "Beef filling",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "tomato sauce",
+      "line": "3 tbsp tomato sauce",
+      "group": "Beef filling",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "flour tortillas",
+      "line": "8 large (10-inch) flour tortillas",
+      "group": "Wraps",
+      "aisle": "bakery",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "sauce",
+      "line": "Salsa, sour cream or chipotle mayo, to taste",
+      "group": "Wraps",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "cheese slices",
+      "line": "8 slices cheddar or Monterey Jack",
+      "group": "Wraps",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "shredded cheese",
+      "line": "1 1/2 cups shredded Mexican-blend cheese",
+      "group": "Cheese crust",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "oil",
+      "line": "Oil, for greasing the pan",
+      "group": "Wraps",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    }
+  ],
+  "steps": [
+    "Heat the olive oil in a skillet over medium-high heat.",
+    "Add the beef, paprika, garlic powder, cayenne and black pepper, and crumble in the bouillon. Cook 3 to 4 minutes.",
+    "Stir in the bell pepper and onion and cook 4 to 5 minutes.",
+    "Add the tomato sauce and cook until combined, then let the filling cool.",
+    "Lay a tortilla down, add a cheese slice in the center, sauce to taste, and about 1/3 cup filling, leaving a border.",
+    "Fold in the sides, then the top and bottom into a tight package, and set seam side down. Repeat with the rest.",
+    "Lightly grease a skillet over medium heat and cook the wraps 2 to 3 minutes per side until golden and crispy.",
+    "Lower the heat to medium-low, melt a small handful of shredded cheese in the pan, and set a wrap on it.",
+    "Cook until the cheese is golden and crispy, then remove and repeat with the remaining wraps."
+  ],
+  "equipment": [
+    "large skillet"
+  ],
+  "tips": [
+    "Cool the filling before wrapping so the tortillas don't tear.",
+    "Melt the cheese slowly on low heat for a crisp, golden crust."
+  ],
+  "completeness": "complete",
+  "missing": "",
+  "source_notes": "Ingredients and method from the caption; the voiceover wasn't usable.",
+  "needs_details": false,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPNH9gmD8/",
+    "canonical_url": "https://tiktok.com/@kookmutsjes/video/7701715089908370721",
+    "platform": "tiktok",
+    "author": "@kookmutsjes",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-11-30T20:07:23Z",
+  "updated_at": "2026-11-30T20:07:23Z",
+  "issues": [
+    56
+  ]
+}
