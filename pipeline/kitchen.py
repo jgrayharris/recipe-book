@@ -140,7 +140,9 @@ def finalize(fields: dict, meta: dict, photo: Path | None) -> dict | None:
         **{k: v for k, v in fields.items() if k not in ("is_recipe", "photo")},
         "needs_details": fields["completeness"] == "thin",
         "photo": has_photo,
-        "source": existing["source"] if existing else meta["source"],
+        # A re-cook keeps the card's link but takes whatever the fresh read learned (creator, full link).
+        "source": {**existing["source"], **{k: v for k, v in meta["source"].items() if v and k != "url"}}
+                  if existing else meta["source"],
         "added_by": existing["added_by"] if existing else meta.get("added_by", ""),
         "added_at": existing["added_at"] if existing else now_iso(),
         "updated_at": now_iso(),
@@ -471,6 +473,7 @@ def selftest() -> None:
         "https://www.youtube.com/shorts/dQw4w9WgXcQ")
     assert canonical_url("https://www.tiktok.com/@chef/video/123?is_from_webapp=1") == \
         "https://tiktok.com/@chef/video/123"
+    assert canonical_url("https://www.tiktok.com/@chef/photo/123?_r=1&_t=x") == "https://tiktok.com/@chef/video/123"
     urls, who, text = parse_body("https://x.com/a\nfrom: Lauren\nvia: email")
     assert urls == ["https://x.com/a"] and who == "Lauren" and text == "https://x.com/a"
     assert slugify("Crispy Gochujang Chicken!! 🔥") == "crispy-gochujang-chicken"

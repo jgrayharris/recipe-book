@@ -104,6 +104,8 @@ def canonical_url(url: str) -> str:
         m = re.search(r"/(p|reel|reels|tv)/([^/]+)", path)
         if m:
             path = f"/p/{m.group(2)}"
+    if platform == "tiktok":   # a slideshow's /photo/ link and its /video/ page are the same post
+        path = re.sub(r"^(/@[^/]+)/photo/(\d+)$", r"\1/video/\2", path)
     return urlunparse(("https", host, path, "", urlencode(query, doseq=True), ""))
 
 

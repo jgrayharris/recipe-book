@@ -21,6 +21,7 @@ BROWSER_UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKi
 DESKTOP_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36")
 MAX_VIDEO_BYTES = 250 * 1024 * 1024
+MAX_SLIDES = 14   # slideshows often write the recipe across every slide; 14 matches a quiet video's stills
 REDDIT_UA = "harris-recipe-book/1.0 (personal recipe saver)"
 TIMEOUT = 25
 MAX_TEXT = 12000
@@ -135,17 +136,27 @@ def _ytdlp(src: dict, workdir: Path) -> None:
         src["cover"] = str(path) if path else None
 
 
+def _tiktok_item(session: requests.Session, url: str) -> tuple[requests.Response, dict | None]:
+    r = session.get(url, timeout=TIMEOUT)
+    r.raise_for_status()
+    m = re.search(r'<script[^>]+id="__UNIVERSAL_DATA_FOR_REHYDRATION__"[^>]*>(.*?)</script>', r.text, re.S)
+    scope = json.loads(m.group(1))["__DEFAULT_SCOPE__"] if m else {}
+    item = next((v["itemInfo"]["itemStruct"] for v in scope.values()
+                 if isinstance(v, dict) and (v.get("itemInfo") or {}).get("itemStruct")), None)
+    return r, item
+
+
 def _tiktok_page(src: dict, workdir: Path) -> None:
     """TikTok's own page carries the post as JSON: caption, creator, cover, video or slideshow."""
     session = requests.Session()   # the video link only works with the page's cookies
     session.headers.update({"User-Agent": DESKTOP_UA, "Accept-Language": "en-US,en"})
     try:
-        r = session.get(src["url"], timeout=TIMEOUT)
-        r.raise_for_status()
-        m = re.search(r'<script[^>]+id="__UNIVERSAL_DATA_FOR_REHYDRATION__"[^>]*>(.*?)</script>', r.text, re.S)
-        scope = json.loads(m.group(1))["__DEFAULT_SCOPE__"] if m else {}
-        item = next((v["itemInfo"]["itemStruct"] for v in scope.values()
-                     if isinstance(v, dict) and (v.get("itemInfo") or {}).get("itemStruct")), None)
+        r, item = _tiktok_item(session, src["url"])
+        # Photo slideshows: TikTok's /photo/ page carries no post data, but the same post
+        # opened as /video/ does, slides included.
+        photo = re.search(r"/(@[^/]+)/photo/(\d+)", urlparse(r.url).path)
+        if not item and photo:
+            r, item = _tiktok_item(session, f"https://www.tiktok.com/{photo.group(1)}/video/{photo.group(2)}")
     except (requests.RequestException, ValueError, KeyError) as e:
         src["notes"].append(f"TikTok page failed: {str(e)[:120]}")
         return
@@ -163,11 +174,12 @@ def _tiktok_page(src: dict, workdir: Path) -> None:
         p = download(cover, workdir / "cover", DESKTOP_UA)
         src["cover"] = str(p) if p else None
     slides = ((item.get("imagePost") or {}).get("images")) or []
-    for i, slide in enumerate(slides[:8], start=1):   # a photo slideshow instead of a video
-        urls = (slide.get("imageURL") or {}).get("urlList") or []
-        p = download(urls[0], workdir / f"image-{i}", DESKTOP_UA) if urls else None
-        if p:
-            src["images"].append(str(p))
+    for i, slide in enumerate(slides[:MAX_SLIDES], start=1):   # a photo slideshow instead of a video
+        for u in (slide.get("imageURL") or {}).get("urlList") or []:   # mirrors of the same image
+            p = download(u, workdir / f"image-{i}", DESKTOP_UA)
+            if p:
+                src["images"].append(str(p))
+                break
     play = video.get("playAddr") or video.get("downloadAddr")
     if play and not slides:
         try:
