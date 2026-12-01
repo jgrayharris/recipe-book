@@ -1,3 +1,15 @@
 {
-  "recipes": {}
+  "recipes": {
+    "pickled-goldfish-crackers-1ba5": {
+      "fav": [],
+      "log": [
+        {
+          "by": "Jordan",
+          "at": "2026-12-01T21:23:15.107Z",
+          "rating": 3,
+          "note": "Coat and prep on pan. \n\nWe used a ziplock bag to mix the juice+pest before adding goldfish. Seems like that stripped a lot of flavor off the goldfish."
+        }
+      ]
+    }
+  }
 }
