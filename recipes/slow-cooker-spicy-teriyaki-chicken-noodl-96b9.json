@@ -1,0 +1,199 @@
+{
+  "id": "slow-cooker-spicy-teriyaki-chicken-noodl-96b9",
+  "title": "Slow Cooker Spicy Teriyaki Chicken Noodles",
+  "summary": "Sweet, salty, spicy shredded chicken and ramen, all cooked in one crock pot.",
+  "servings": 4,
+  "total_minutes": 340,
+  "active_minutes": 20,
+  "difficulty": "Easy",
+  "difficulty_reason": "Whisk a sauce in the slow cooker, add chicken, then noodles at the end.",
+  "meal": [
+    "dinner"
+  ],
+  "cuisine": "Fusion",
+  "protein": "chicken",
+  "cravings": [
+    "spicy",
+    "saucy",
+    "comfort"
+  ],
+  "ingredients": [
+    {
+      "item": "soy sauce",
+      "line": "1 cup soy sauce",
+      "group": "Sauce",
+      "aisle": "international",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "rice vinegar",
+      "line": "1/4 cup rice vinegar",
+      "group": "Sauce",
+      "aisle": "international",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "sesame oil",
+      "line": "1 tbsp toasted sesame oil",
+      "group": "Sauce",
+      "aisle": "international",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "brown sugar",
+      "line": "1/2 cup brown sugar",
+      "group": "Sauce",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "sriracha",
+      "line": "2 tbsp sriracha",
+      "group": "Sauce",
+      "aisle": "international",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "garlic",
+      "line": "1 tbsp garlic paste",
+      "group": "Sauce",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "cornstarch",
+      "line": "2 tbsp cornstarch",
+      "group": "Sauce",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "honey",
+      "line": "2 tbsp honey",
+      "group": "Sauce",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "crushed red pepper",
+      "line": "1 tsp crushed red pepper flakes",
+      "group": "Sauce",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": true
+    },
+    {
+      "item": "chicken thighs",
+      "line": "2 lb boneless, skinless chicken thighs, cut in strips",
+      "group": "",
+      "aisle": "meat & seafood",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "red bell pepper",
+      "line": "1 red bell pepper, sliced",
+      "group": "",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "broccoli",
+      "line": "2 cups broccoli florets",
+      "group": "",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "ramen noodles",
+      "line": "3 blocks instant ramen noodles, seasoning packets discarded",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "chicken broth",
+      "line": "1/2 cup chicken broth",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "sriracha",
+      "line": "Sriracha, to drizzle",
+      "group": "To serve",
+      "aisle": "international",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "kewpie mayo",
+      "line": "Kewpie mayo, to drizzle",
+      "group": "To serve",
+      "aisle": "international",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "scallions",
+      "line": "Sliced scallions",
+      "group": "To serve",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "sesame seeds",
+      "line": "Sesame seeds",
+      "group": "To serve",
+      "aisle": "spices",
+      "staple": false,
+      "estimated": false
+    }
+  ],
+  "steps": [
+    "Add the soy sauce, rice vinegar, sesame oil, brown sugar, sriracha, garlic paste, cornstarch, honey and red pepper flakes to the slow cooker and stir.",
+    "Add the chicken strips and bell pepper and stir to coat.",
+    "Cover and cook on high for about 5 hours, until the chicken is tender.",
+    "Shred the chicken right in the pot and stir it into the sauce.",
+    "Add the broccoli and lay the uncooked ramen blocks on top. Pour in the chicken broth, cover and cook 15 to 20 minutes, until the noodles soften.",
+    "Toss everything together. Top with sriracha, Kewpie mayo, scallions and sesame seeds."
+  ],
+  "equipment": [
+    "slow cooker"
+  ],
+  "tips": [
+    "Discard the ramen seasoning packets; the sauce is plenty salty.",
+    "Stir the noodles in once they soften so they don't clump."
+  ],
+  "completeness": "thin",
+  "missing": "Most amounts weren't given in the video; the caption on TikTok may list them.",
+  "source_notes": "Ingredients and method from the voiceover and video stills; amounts and noodle timing are estimates.",
+  "needs_details": true,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPN4pu1bq/",
+    "canonical_url": "https://tiktok.com/@landncooks/video/7714742464745065759",
+    "platform": "tiktok",
+    "author": "@landncooks",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-12-03T20:07:18Z",
+  "updated_at": "2026-12-03T20:07:18Z",
+  "issues": [
+    60
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "slow-cooker-pizza-soup-6c9c",
+  "title": "Slow Cooker Pizza Soup",
+  "summary": "Sausage, pepperoni and pizza sauce simmer all day into a cheesy, comforting soup.",
+  "servings": 6,
+  "total_minutes": 435,
+  "active_minutes": 20,
+  "difficulty": "Easy",
+  "difficulty_reason": "Brown the sausage, dump everything in the slow cooker and wait.",
+  "meal": [
+    "dinner"
+  ],
+  "cuisine": "American",
+  "protein": "pork",
+  "cravings": [
+    "comfort",
+    "cheesy",
+    "hearty",
+    "saucy"
+  ],
+  "ingredients": [
+    {
+      "item": "ground italian sausage",
+      "line": "1 lb ground Italian sausage, casings removed",
+      "group": "",
+      "aisle": "meat & seafood",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "onion",
+      "line": "1 onion, diced",
+      "group": "",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "red bell pepper",
+      "line": "1 red bell pepper, diced",
+      "group": "",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "garlic",
+      "line": "5 to 7 cloves garlic, minced",
+      "group": "",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "mini pepperoni",
+      "line": "1 (5-oz) bag mini pepperoni",
+      "group": "",
+      "aisle": "meat & seafood",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "pizza sauce",
+      "line": "1 (14-oz) jar pizza sauce",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "chicken base",
+      "line": "1 tbsp chicken base (optional)",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "chicken broth",
+      "line": "4 cups chicken or beef broth",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "italian seasoning",
+      "line": "1 tbsp dried Italian seasoning",
+      "group": "",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "salt",
+      "line": "Kosher salt, to taste",
+      "group": "",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "black pepper",
+      "line": "Black pepper, to taste",
+      "group": "",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "crushed red pepper",
+      "line": "Crushed red pepper flakes, to taste",
+      "group": "",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "spinach",
+      "line": "5 oz fresh spinach, chopped",
+      "group": "",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "mozzarella",
+      "line": "1 to 2 cups shredded mozzarella",
+      "group": "To serve",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "garlic bread",
+      "line": "Garlic bread or garlic toast (optional)",
+      "group": "To serve",
+      "aisle": "bakery",
+      "staple": false,
+      "estimated": false
+    }
+  ],
+  "steps": [
+    "Brown the sausage in a skillet over medium heat for 6 to 8 minutes, breaking it up as it cooks. Drain the excess grease and transfer it to the slow cooker.",
+    "Add the onion, bell pepper, garlic, pepperoni, pizza sauce, chicken base, broth, Italian seasoning, salt, pepper and red pepper flakes.",
+    "Cook on low for 6 to 8 hours.",
+    "Stir in the spinach and cook 30 minutes more.",
+    "Taste and adjust the salt, pepper, Italian seasoning and red pepper flakes.",
+    "Ladle into bowls and top with mozzarella. Serve with garlic bread."
+  ],
+  "equipment": [
+    "slow cooker"
+  ],
+  "tips": [
+    "Taste at the end: the pepperoni and broth are salty, so season last."
+  ],
+  "completeness": "complete",
+  "missing": "",
+  "source_notes": "Ingredients and method from the recipe page's structured data; photo is the post's cover image.",
+  "needs_details": false,
+  "photo": true,
+  "source": {
+    "url": "https://cookswellwithothers.com/2023/11/27/slow-cooker-pizza-soup/",
+    "canonical_url": "https://cookswellwithothers.com/2023/11/27/slow-cooker-pizza-soup",
+    "platform": "web",
+    "author": "",
+    "title": "Slow Cooker Pizza Soup"
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-12-03T20:07:18Z",
+  "updated_at": "2026-12-03T20:07:18Z",
+  "issues": [
+    59
+  ]
+}

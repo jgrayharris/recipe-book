@@ -1,0 +1,129 @@
+{
+  "id": "southern-cheese-dreams-931e",
+  "title": "Southern Cheese Dreams",
+  "summary": "Crisp-edged little cheddar sandwiches from the 1950s; a retro party appetizer that disappears fast.",
+  "servings": 16,
+  "total_minutes": 35,
+  "active_minutes": 20,
+  "difficulty": "Easy",
+  "difficulty_reason": "Mix a cheese spread, sandwich it between bread and bake.",
+  "meal": [
+    "snack"
+  ],
+  "cuisine": "American",
+  "protein": "vegetarian",
+  "cravings": [
+    "cheesy",
+    "crispy",
+    "comfort"
+  ],
+  "ingredients": [
+    {
+      "item": "sharp cheddar",
+      "line": "8 oz sharp cheddar, freshly grated",
+      "group": "Cheese spread",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "butter",
+      "line": "1/2 cup (1 stick) butter, softened",
+      "group": "Cheese spread",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "heavy cream",
+      "line": "3 tbsp heavy cream, plus more if needed",
+      "group": "Cheese spread",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "worcestershire sauce",
+      "line": "1 tsp Worcestershire sauce",
+      "group": "Cheese spread",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "eggs",
+      "line": "1 large egg, lightly beaten",
+      "group": "Cheese spread",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "dry mustard",
+      "line": "1/2 tsp dry mustard",
+      "group": "Cheese spread",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "cayenne pepper",
+      "line": "1/4 tsp cayenne pepper",
+      "group": "Cheese spread",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "garlic powder",
+      "line": "1/4 tsp garlic powder",
+      "group": "Cheese spread",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "white bread",
+      "line": "16 slices white sandwich bread, crusts removed",
+      "group": "",
+      "aisle": "bakery",
+      "staple": false,
+      "estimated": false
+    }
+  ],
+  "steps": [
+    "Heat the oven to 375°F and line a baking sheet with parchment paper.",
+    "Beat the cheddar, butter, cream, Worcestershire, egg, dry mustard, cayenne and garlic powder with a hand mixer on medium until well combined and spreadable. Add a little more cream if it's stiff.",
+    "Trim the crusts off the bread and cut each slice in half.",
+    "Spread filling on half the pieces and top each with another piece to make small sandwiches.",
+    "Spread the cheese mixture over the tops and sides of each sandwich.",
+    "Arrange the sandwiches on the baking sheet and bake about 15 minutes, until crisp and golden brown on the bottom and top.",
+    "Serve warm."
+  ],
+  "equipment": [
+    "hand mixer"
+  ],
+  "tips": [
+    "Grate the cheese yourself from a block; it melts smoother than pre-shredded.",
+    "Go easy on the cayenne.",
+    "Save the crusts for breadcrumbs or croutons."
+  ],
+  "completeness": "partial",
+  "missing": "The video didn't say exactly where the spread goes on the outside, or the oven time beyond about 15 minutes.",
+  "source_notes": "Amounts from the voiceover; method from the voiceover and video stills. Outer coating step inferred from the finished look.",
+  "needs_details": false,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPNV2tk4g/",
+    "canonical_url": "https://tiktok.com/@allquedup/video/7714478895566802207",
+    "platform": "tiktok",
+    "author": "@allquedup",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-12-03T20:07:18Z",
+  "updated_at": "2026-12-03T20:07:18Z",
+  "issues": [
+    61
+  ]
+}
