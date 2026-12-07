@@ -1,0 +1,277 @@
+{
+  "id": "sugar-cookie-pull-apart-bread-395e",
+  "title": "Sugar Cookie Pull-Apart Bread",
+  "summary": "Soft yeasted bread layered with sugar cookie dough and sprinkles, finished with a sweet almond glaze.",
+  "servings": 10,
+  "total_minutes": 190,
+  "active_minutes": 50,
+  "difficulty": "Moderate",
+  "difficulty_reason": "Yeast dough plus a cookie filling to roll, stack and assemble, with two rises.",
+  "meal": [
+    "dessert",
+    "breakfast"
+  ],
+  "cuisine": "American",
+  "protein": "none",
+  "cravings": [
+    "sweet",
+    "comfort"
+  ],
+  "ingredients": [
+    {
+      "item": "milk",
+      "line": "1 cup warm milk",
+      "group": "Dough",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "active dry yeast",
+      "line": "1 tbsp active dry yeast",
+      "group": "Dough",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "sugar",
+      "line": "1/3 cup granulated sugar",
+      "group": "Dough",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "butter",
+      "line": "1/3 cup salted butter, softened",
+      "group": "Dough",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "eggs",
+      "line": "2 large eggs",
+      "group": "Dough",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "almond extract",
+      "line": "1 tsp almond extract",
+      "group": "Dough",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "cake batter extract",
+      "line": "1 tsp cake batter extract",
+      "group": "Dough",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "vanilla bean paste",
+      "line": "1 tsp vanilla bean paste",
+      "group": "Dough",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "bread flour",
+      "line": "4 1/2 to 5 cups bread flour",
+      "group": "Dough",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "milk powder",
+      "line": "2 tbsp milk powder",
+      "group": "Dough",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "salt",
+      "line": "3/4 tsp salt",
+      "group": "Dough",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "butter",
+      "line": "1/2 cup salted butter, softened",
+      "group": "Sugar cookie filling",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "sugar",
+      "line": "3/4 cup granulated sugar",
+      "group": "Sugar cookie filling",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "eggs",
+      "line": "1 large egg",
+      "group": "Sugar cookie filling",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "vanilla extract",
+      "line": "1 tsp vanilla extract",
+      "group": "Sugar cookie filling",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "almond extract",
+      "line": "1/2 tsp almond extract",
+      "group": "Sugar cookie filling",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "butter extract",
+      "line": "1/4 tsp butter extract (optional)",
+      "group": "Sugar cookie filling",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "all-purpose flour",
+      "line": "1 1/4 cups all-purpose flour",
+      "group": "Sugar cookie filling",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "cinnamon",
+      "line": "1 tsp cinnamon",
+      "group": "Sugar cookie filling",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "salt",
+      "line": "1/4 tsp salt",
+      "group": "Sugar cookie filling",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "christmas nonpareils",
+      "line": "Christmas nonpareils, to taste",
+      "group": "Sugar cookie filling",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "butter",
+      "line": "2 tbsp salted butter, melted",
+      "group": "Glaze",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "powdered sugar",
+      "line": "1 1/2 cups powdered sugar, or to taste",
+      "group": "Glaze",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "heavy cream",
+      "line": "2 tbsp heavy cream",
+      "group": "Glaze",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "vanilla bean paste",
+      "line": "1 tsp vanilla bean paste",
+      "group": "Glaze",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "almond extract",
+      "line": "1 tsp almond extract",
+      "group": "Glaze",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "christmas sprinkles",
+      "line": "Christmas sprinkles, for finishing",
+      "group": "Glaze",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    }
+  ],
+  "steps": [
+    "Stir the warm milk, yeast and sugar together and let sit 5 to 10 minutes, until foamy.",
+    "Mix in the softened butter, eggs, almond extract, cake batter extract and vanilla bean paste until combined.",
+    "Add 3 cups of the bread flour and mix, then another cup, then the rest a little at a time along with the milk powder and salt. Knead until smooth, soft and stretchy; it should be slightly tacky but hold together.",
+    "Put the dough in a greased bowl, cover, and let rise somewhere warm for about 1 hour, until doubled.",
+    "Meanwhile, cream the filling butter and sugar, mix in the egg and extracts, then stir in the flour, cinnamon and salt to make a soft cookie dough.",
+    "Gently punch down the risen dough and roll it into a large rectangle about 1/4 inch thick. Spread the cookie dough evenly over it and scatter with nonpareils.",
+    "Cut the rectangle into 3 long strips, stack the strips on top of each other, then cut the stack into 5 equal sections.",
+    "Stand the sections upright next to each other in a parchment-lined loaf pan. Cover and let rise 20 to 30 minutes, until slightly puffy.",
+    "Heat the oven to 350°F. Bake 30 to 45 minutes, until golden and 170 to 180°F in the center; tent with foil if the top browns too fast.",
+    "Whisk the melted butter and powdered sugar, then the cream, vanilla bean paste and almond extract, adding more sugar or cream until drizzly.",
+    "Drizzle the glaze over the warm bread, top with extra sprinkles, and pull apart to serve."
+  ],
+  "equipment": [
+    "loaf pan",
+    "stand mixer"
+  ],
+  "tips": [
+    "Spoon flour into the cup and level it rather than scooping. Start with 4 cups and add more only as needed for a soft dough.",
+    "Tent the loaf with foil if the top browns before the center reaches 170°F."
+  ],
+  "completeness": "complete",
+  "missing": "",
+  "source_notes": "Full recipe from the creator's caption; frames used to confirm the assembly and finish. The audio was only a song.",
+  "needs_details": false,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPNqQAhLS/",
+    "canonical_url": "https://tiktok.com/@sugarspiceddreams/video/7714434409629371662",
+    "platform": "tiktok",
+    "author": "@sugarspiceddreams",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-12-07T20:06:31Z",
+  "updated_at": "2026-12-07T20:06:31Z",
+  "issues": [
+    62
+  ]
+}
