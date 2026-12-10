@@ -1,0 +1,173 @@
+{
+  "id": "chile-colorado-40d6",
+  "title": "Chile Colorado",
+  "summary": "Fork-tender chuck roast in a rich red chile sauce, made for piling into flour tortillas.",
+  "servings": 6,
+  "total_minutes": 190,
+  "active_minutes": 50,
+  "difficulty": "Moderate",
+  "difficulty_reason": "Searing in batches, blending a chile sauce and a long, stir-as-it-thickens simmer.",
+  "meal": [
+    "dinner"
+  ],
+  "cuisine": "Mexican",
+  "protein": "beef",
+  "cravings": [
+    "hearty",
+    "spicy",
+    "saucy",
+    "comfort"
+  ],
+  "ingredients": [
+    {
+      "item": "guajillo chiles",
+      "line": "8 dried guajillo chiles, stemmed and seeded",
+      "group": "Red Chile Sauce",
+      "aisle": "international",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "ancho chiles",
+      "line": "5 dried ancho chiles, stemmed and seeded",
+      "group": "Red Chile Sauce",
+      "aisle": "international",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "chiles de árbol",
+      "line": "3 dried árbol chiles, stemmed (optional)",
+      "group": "Red Chile Sauce",
+      "aisle": "international",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "garlic",
+      "line": "6 cloves garlic",
+      "group": "Red Chile Sauce",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "beef stock",
+      "line": "3 cups hot beef stock",
+      "group": "Red Chile Sauce",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "chuck roast",
+      "line": "3 lb chuck roast, cut into 1 1/2-inch cubes",
+      "group": "Braised Beef",
+      "aisle": "meat & seafood",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "kosher salt",
+      "line": "2 tsp kosher salt, plus more to taste",
+      "group": "Braised Beef",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "black pepper",
+      "line": "1 tsp coarse black pepper",
+      "group": "Braised Beef",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "beef tallow",
+      "line": "2 tbsp beef tallow",
+      "group": "Braised Beef",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "ground cumin",
+      "line": "1 tbsp ground cumin",
+      "group": "Braised Beef",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "mexican oregano",
+      "line": "2 tsp Mexican oregano",
+      "group": "Braised Beef",
+      "aisle": "spices",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "bay leaves",
+      "line": "2 bay leaves",
+      "group": "Braised Beef",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "beef stock",
+      "line": "5 cups beef stock",
+      "group": "Braised Beef",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "flour tortillas",
+      "line": "Flour tortillas, for serving",
+      "group": "To serve",
+      "aisle": "bakery",
+      "staple": false,
+      "estimated": true
+    }
+  ],
+  "steps": [
+    "Remove the stems and seeds from the guajillo and ancho chiles, and the stems from the árbol chiles.",
+    "Soak the chiles and garlic in the 3 cups of hot beef stock for 15 to 20 minutes, until soft and pliable.",
+    "Blend the chiles, garlic and soaking liquid until completely smooth.",
+    "Season the cubed beef with the salt and pepper, then sear it in the tallow in a Dutch oven, in batches so it browns instead of steams.",
+    "Drain off most of the excess fat, return all the beef to the pot, add the cumin and oregano, and stir for a minute.",
+    "Add the 5 cups of stock and the bay leaves, and simmer uncovered for 60 to 80 minutes.",
+    "Stir in the chile sauce and simmer uncovered another 45 to 60 minutes, stirring more often as it thickens, until the beef is fork-tender.",
+    "Remove the bay leaves, adjust the salt, and serve in warm flour tortillas."
+  ],
+  "equipment": [
+    "Dutch oven",
+    "blender",
+    "splatter screen"
+  ],
+  "tips": [
+    "Use a splatter screen while the sauce simmers; it spits.",
+    "Stir more often toward the end as the sauce thickens so it doesn't scorch.",
+    "Dried chiles stain, so watch your clothes and countertops."
+  ],
+  "completeness": "complete",
+  "missing": "",
+  "source_notes": "Ingredients and method from the caption; the video confirmed the steps. Serving count and tortillas are my estimate.",
+  "needs_details": false,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPNEDeePY/",
+    "canonical_url": "https://tiktok.com/@chilesandsmoke/video/7717312698547047711",
+    "platform": "tiktok",
+    "author": "@chilesandsmoke",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-12-10T20:06:40Z",
+  "updated_at": "2026-12-10T20:06:40Z",
+  "issues": [
+    63
+  ]
+}

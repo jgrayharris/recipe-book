@@ -1,0 +1,234 @@
+{
+  "id": "cheesy-hot-honey-hash-browns-8f89",
+  "title": "Cheesy Hot Honey Hash Browns",
+  "summary": "Deep-fried cheddar hash brown patties with a sticky garlic hot honey glaze; shatteringly crisp.",
+  "servings": 4,
+  "total_minutes": 75,
+  "active_minutes": 40,
+  "difficulty": "Moderate",
+  "difficulty_reason": "Deep frying, freezing and shaping patties, and a quick glaze to time while the patties are hot.",
+  "meal": [
+    "snack",
+    "side"
+  ],
+  "cuisine": "American",
+  "protein": "vegetarian",
+  "cravings": [
+    "crispy",
+    "cheesy",
+    "spicy",
+    "sweet"
+  ],
+  "ingredients": [
+    {
+      "item": "russet potatoes",
+      "line": "3 large russet potatoes (about 2 lb), peeled",
+      "group": "Hash Brown Patties",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "cornstarch",
+      "line": "3 tbsp cornstarch",
+      "group": "Hash Brown Patties",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "cheddar",
+      "line": "1 cup (4 oz) sharp cheddar, finely shredded",
+      "group": "Hash Brown Patties",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "smoked paprika",
+      "line": "1 tsp smoked paprika",
+      "group": "Hash Brown Patties",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "garlic powder",
+      "line": "1 tsp garlic powder",
+      "group": "Hash Brown Patties",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "onion powder",
+      "line": "1 tsp onion powder",
+      "group": "Hash Brown Patties",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "cayenne pepper",
+      "line": "1 tsp cayenne pepper",
+      "group": "Hash Brown Patties",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "dried thyme",
+      "line": "1 tsp dried thyme, rubbed between your fingers",
+      "group": "Hash Brown Patties",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "kosher salt",
+      "line": "1/2 tsp kosher salt, plus extra for the boiling water",
+      "group": "Hash Brown Patties",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "black pepper",
+      "line": "1/2 tsp freshly cracked black pepper",
+      "group": "Hash Brown Patties",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "frying oil",
+      "line": "Peanut, canola or avocado oil, for deep frying (2 to 3 inches)",
+      "group": "Hash Brown Patties",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "butter",
+      "line": "2 tbsp unsalted butter",
+      "group": "Garlic Hot Honey Glaze",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "honey",
+      "line": "1/2 cup pure honey",
+      "group": "Garlic Hot Honey Glaze",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "garlic",
+      "line": "2 tbsp finely minced fresh garlic",
+      "group": "Garlic Hot Honey Glaze",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "hot sauce",
+      "line": "3 tbsp vinegar-based hot sauce (Frank's RedHot or Crystal)",
+      "group": "Garlic Hot Honey Glaze",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "apple cider vinegar",
+      "line": "2 tsp apple cider vinegar",
+      "group": "Garlic Hot Honey Glaze",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "red pepper flakes",
+      "line": "2 tsp crushed red pepper flakes",
+      "group": "Garlic Hot Honey Glaze",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "smoked paprika",
+      "line": "1 tsp smoked paprika",
+      "group": "Garlic Hot Honey Glaze",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "garlic powder",
+      "line": "1 tsp garlic powder",
+      "group": "Garlic Hot Honey Glaze",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "cayenne pepper",
+      "line": "1/2 tsp cayenne pepper",
+      "group": "Garlic Hot Honey Glaze",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "kosher salt",
+      "line": "Pinch of kosher salt",
+      "group": "Garlic Hot Honey Glaze",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    }
+  ],
+  "steps": [
+    "Put the whole peeled potatoes in a pot, cover with cold salted water, and boil over high heat for 7 to 8 minutes, until the outsides are just fork-tender and the centers are still firm.",
+    "Drain right away and let the potatoes cool on a plate for 10 minutes (or 15 minutes in the fridge) until dry on the surface, then grate on the large holes of a box grater into a big bowl.",
+    "Add the cornstarch, cheddar, paprika, garlic powder, onion powder, cayenne, thyme, salt and pepper, and toss gently with a fork or your hands without mashing the shreds.",
+    "Divide into 6 to 8 portions, pack each firmly into a 1/2-inch-thick oval patty on a parchment-lined baking sheet, and freeze solid for 20 to 30 minutes.",
+    "Heat 2 to 3 inches of oil in a Dutch oven or deep fryer to 375°F.",
+    "Lower 2 or 3 frozen patties in at a time with a spider strainer, nudge them gently after 1 minute so they don't stick, and fry 3 to 4 minutes total until deep golden and crisp.",
+    "Drain the patties on a wire rack set over a baking sheet for 60 seconds.",
+    "Meanwhile, melt the butter in a small saucepan over medium-low heat, stir in the garlic, then the remaining glaze ingredients, and simmer gently 2 to 3 minutes, stirring constantly, until glossy and thick.",
+    "Take the glaze off the heat and let it stand 60 seconds to thicken.",
+    "Brush a thin, even layer over each hot hash brown, let it set for 30 seconds, and serve in a single layer."
+  ],
+  "equipment": [
+    "Dutch oven",
+    "box grater",
+    "spider strainer",
+    "frying thermometer",
+    "wire rack"
+  ],
+  "tips": [
+    "Don't let the potatoes cook through when boiling; firm centers keep the shreds from turning to mush.",
+    "Fry the patties straight from the freezer so they hold together in the oil.",
+    "Glaze the patties while they're still hot so it sets into a glassy shell."
+  ],
+  "completeness": "complete",
+  "missing": "",
+  "source_notes": "Full ingredients and method from the caption; the video stills match the steps.",
+  "needs_details": false,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPNEDTgjj/",
+    "canonical_url": "https://tiktok.com/@thezachchoi/video/7717373765503552799",
+    "platform": "tiktok",
+    "author": "@thezachchoi",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-12-10T20:06:40Z",
+  "updated_at": "2026-12-10T20:06:40Z",
+  "issues": [
+    64
+  ]
+}
