@@ -1,0 +1,126 @@
+{
+  "id": "cheddar-bay-sausage-balls-ea31",
+  "title": "Cheddar Bay Sausage Balls",
+  "summary": "Cheesy, crisp-bottomed sausage bites with a garlicky butter glaze, ideal for a party.",
+  "servings": 12,
+  "total_minutes": 50,
+  "active_minutes": 15,
+  "difficulty": "Easy",
+  "difficulty_reason": "Mix, roll and bake on one sheet pan.",
+  "meal": [
+    "snack"
+  ],
+  "cuisine": "American",
+  "protein": "pork",
+  "cravings": [
+    "cheesy",
+    "crispy",
+    "comfort"
+  ],
+  "ingredients": [
+    {
+      "item": "cheddar bay biscuit mix",
+      "line": "1 box (11.36 oz) Cheddar Bay biscuit mix, seasoning packet saved",
+      "group": "Sausage balls",
+      "aisle": "bakery",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "pork sausage",
+      "line": "1 lb regular and 1/2 lb hot breakfast sausage",
+      "group": "Sausage balls",
+      "aisle": "meat & seafood",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "sharp cheddar",
+      "line": "8 oz sharp cheddar, shredded",
+      "group": "Sausage balls",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "smoked gouda",
+      "line": "8 oz smoked gouda, shredded",
+      "group": "Sausage balls",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "milk",
+      "line": "1/2 cup milk",
+      "group": "Sausage balls",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "cream cheese",
+      "line": "4 oz cream cheese (optional)",
+      "group": "Sausage balls",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "butter",
+      "line": "1/4 cup butter, melted",
+      "group": "Glaze",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "honey",
+      "line": "1 tbsp honey",
+      "group": "Glaze",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "honey mustard",
+      "line": "Honey mustard, for dipping",
+      "group": "To serve",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    }
+  ],
+  "steps": [
+    "Heat the oven to 350°F and line a sheet pan with parchment.",
+    "Combine the biscuit mix, sausage, cheeses, milk and cream cheese in a large bowl, saving the seasoning packet.",
+    "Mix well by hand until fully combined.",
+    "Roll into golf-ball-sized balls and arrange on the sheet pan.",
+    "Bake 30 to 35 minutes, until golden and crisp on the bottoms.",
+    "Stir the seasoning packet and honey into the melted butter and brush generously over the hot balls.",
+    "Serve warm with honey mustard."
+  ],
+  "equipment": [],
+  "tips": [
+    "Keep the seasoning packet from the biscuit mix; it makes the glaze.",
+    "Use gloves or damp hands to roll the sticky mixture."
+  ],
+  "completeness": "partial",
+  "missing": "Amounts for the cheese and cream cheese were spoken loosely; the caption doesn't list ingredients.",
+  "source_notes": "Ingredients and method from the voiceover; box size and serving count estimated.",
+  "needs_details": false,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPFrKB25S/",
+    "canonical_url": "https://tiktok.com/@celinandcenzo/video/7715963773286124831",
+    "platform": "tiktok",
+    "author": "@celinandcenzo",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-12-17T20:06:55Z",
+  "updated_at": "2026-12-17T20:06:55Z",
+  "issues": [
+    67
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "honey-chipotle-chicken-mac-and-cheese-56c0",
+  "title": "Honey Chipotle Chicken Mac and Cheese",
+  "summary": "Smoky-sweet slow cooker chicken folded into a very cheesy, creamy pasta.",
+  "servings": 8,
+  "total_minutes": 330,
+  "active_minutes": 30,
+  "difficulty": "Easy",
+  "difficulty_reason": "Blend a marinade, slow cook, shred, then stir in cheese and pasta.",
+  "meal": [
+    "dinner"
+  ],
+  "cuisine": "American",
+  "protein": "chicken",
+  "cravings": [
+    "cheesy",
+    "comfort",
+    "saucy",
+    "hearty"
+  ],
+  "ingredients": [
+    {
+      "item": "chicken thighs",
+      "line": "2 lb boneless, skinless chicken thighs",
+      "group": "Chicken",
+      "aisle": "meat & seafood",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "chipotle peppers in adobo",
+      "line": "1 can (7 oz) chipotle peppers in adobo",
+      "group": "Chicken",
+      "aisle": "international",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "onion",
+      "line": "1/2 onion, chopped",
+      "group": "Chicken",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "garlic",
+      "line": "4 cloves garlic",
+      "group": "Chicken",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "honey",
+      "line": "1/3 cup honey, plus more to drizzle",
+      "group": "Chicken",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "mild cheddar",
+      "line": "8 oz block mild cheddar, shredded",
+      "group": "Cheese sauce",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "cream cheese",
+      "line": "8 oz block cream cheese",
+      "group": "Cheese sauce",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "american cheese",
+      "line": "3 slices American cheese",
+      "group": "Cheese sauce",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "heavy cream",
+      "line": "1/2 cup heavy cream",
+      "group": "Cheese sauce",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "pasta",
+      "line": "1 lb rotini or macaroni, cooked",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "ranch",
+      "line": "Ranch dressing, to drizzle",
+      "group": "To serve",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "parsley",
+      "line": "Chopped parsley",
+      "group": "To serve",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": true
+    }
+  ],
+  "steps": [
+    "Blend the chipotles with adobo, onion, garlic and honey until smooth.",
+    "Put the chicken thighs in the slow cooker and pour the sauce over them.",
+    "Cover and cook on high for about 4 hours, until tender.",
+    "Shred the chicken in the pot and stir it back into the sauce.",
+    "Stir in the cheddar, cream cheese, American cheese and heavy cream until melted and smooth.",
+    "Fold in the cooked pasta until coated.",
+    "Serve drizzled with ranch and honey, and sprinkle with parsley."
+  ],
+  "equipment": [
+    "slow cooker",
+    "blender"
+  ],
+  "tips": [
+    "Cook the pasta just shy of done; it keeps softening in the hot sauce.",
+    "Taste before adding more honey; the chipotles bring real heat."
+  ],
+  "completeness": "partial",
+  "missing": "The video gave no amounts for the honey, garlic or pasta; the TikTok caption only lists the title.",
+  "source_notes": "Ingredients and method from the voiceover and stills; several amounts estimated.",
+  "needs_details": false,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPFrKJqKL/",
+    "canonical_url": "https://tiktok.com/@landncooks/video/7716682219435167007",
+    "platform": "tiktok",
+    "author": "@landncooks",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-12-17T20:06:55Z",
+  "updated_at": "2026-12-17T20:06:55Z",
+  "issues": [
+    68
+  ]
+}

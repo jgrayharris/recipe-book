@@ -1,21 +1,22 @@
 {
   "id": "slow-cooker-spicy-teriyaki-chicken-noodl-96b9",
   "title": "Slow Cooker Spicy Teriyaki Chicken Noodles",
-  "summary": "Sweet, salty, spicy shredded chicken and ramen, all cooked in one crock pot.",
-  "servings": 4,
-  "total_minutes": 340,
-  "active_minutes": 20,
+  "summary": "Fall-apart chicken in a sweet-spicy sauce with ramen noodles, all cooked in one slow cooker.",
+  "servings": 6,
+  "total_minutes": 345,
+  "active_minutes": 25,
   "difficulty": "Easy",
-  "difficulty_reason": "Whisk a sauce in the slow cooker, add chicken, then noodles at the end.",
+  "difficulty_reason": "Dump the sauce, chicken and veg in a slow cooker; shred and stir in noodles.",
   "meal": [
     "dinner"
   ],
-  "cuisine": "Fusion",
+  "cuisine": "Japanese",
   "protein": "chicken",
   "cravings": [
     "spicy",
     "saucy",
-    "comfort"
+    "comfort",
+    "hearty"
   ],
   "ingredients": [
     {
@@ -24,13 +25,13 @@
       "group": "Sauce",
       "aisle": "international",
       "staple": false,
-      "estimated": false
+      "estimated": true
     },
     {
       "item": "rice vinegar",
       "line": "1/4 cup rice vinegar",
       "group": "Sauce",
-      "aisle": "international",
+      "aisle": "pantry",
       "staple": false,
       "estimated": true
     },
@@ -44,7 +45,7 @@
     },
     {
       "item": "brown sugar",
-      "line": "1/2 cup brown sugar",
+      "line": "1/2 cup brown sugar, packed",
       "group": "Sauce",
       "aisle": "pantry",
       "staple": false,
@@ -60,7 +61,7 @@
     },
     {
       "item": "garlic",
-      "line": "1 tbsp garlic paste",
+      "line": "1 tbsp garlic paste (or 4 cloves, minced)",
       "group": "Sauce",
       "aisle": "produce",
       "staple": false,
@@ -71,7 +72,7 @@
       "line": "2 tbsp cornstarch",
       "group": "Sauce",
       "aisle": "pantry",
-      "staple": false,
+      "staple": true,
       "estimated": true
     },
     {
@@ -83,8 +84,8 @@
       "estimated": true
     },
     {
-      "item": "crushed red pepper",
-      "line": "1 tsp crushed red pepper flakes",
+      "item": "chili flakes",
+      "line": "1 tsp red pepper flakes",
       "group": "Sauce",
       "aisle": "spices",
       "staple": true,
@@ -92,14 +93,22 @@
     },
     {
       "item": "chicken thighs",
-      "line": "2 lb boneless, skinless chicken thighs, cut in strips",
+      "line": "2 lb boneless, skinless chicken thighs, cut into strips",
       "group": "",
       "aisle": "meat & seafood",
       "staple": false,
       "estimated": true
     },
     {
-      "item": "red bell pepper",
+      "item": "onion",
+      "line": "1/2 white onion, sliced",
+      "group": "",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "bell pepper",
       "line": "1 red bell pepper, sliced",
       "group": "",
       "aisle": "produce",
@@ -116,7 +125,7 @@
     },
     {
       "item": "ramen noodles",
-      "line": "3 blocks instant ramen noodles, seasoning packets discarded",
+      "line": "3 packs instant ramen noodle cakes (seasoning packets discarded)",
       "group": "",
       "aisle": "pantry",
       "staple": false,
@@ -132,27 +141,19 @@
     },
     {
       "item": "sriracha",
-      "line": "Sriracha, to drizzle",
+      "line": "Extra sriracha, to finish",
       "group": "To serve",
       "aisle": "international",
       "staple": false,
-      "estimated": false
+      "estimated": true
     },
     {
       "item": "kewpie mayo",
-      "line": "Kewpie mayo, to drizzle",
+      "line": "Kewpie mayo, drizzled",
       "group": "To serve",
-      "aisle": "international",
+      "aisle": "pantry",
       "staple": false,
-      "estimated": false
-    },
-    {
-      "item": "scallions",
-      "line": "Sliced scallions",
-      "group": "To serve",
-      "aisle": "produce",
-      "staple": false,
-      "estimated": false
+      "estimated": true
     },
     {
       "item": "sesame seeds",
@@ -160,28 +161,37 @@
       "group": "To serve",
       "aisle": "spices",
       "staple": false,
-      "estimated": false
+      "estimated": true
+    },
+    {
+      "item": "scallions",
+      "line": "2 scallions, sliced",
+      "group": "To serve",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": true
     }
   ],
   "steps": [
-    "Add the soy sauce, rice vinegar, sesame oil, brown sugar, sriracha, garlic paste, cornstarch, honey and red pepper flakes to the slow cooker and stir.",
-    "Add the chicken strips and bell pepper and stir to coat.",
+    "Whisk the soy sauce, rice vinegar, sesame oil, brown sugar, sriracha, garlic, cornstarch, honey and chili flakes together in the slow cooker.",
+    "Add the chicken strips, sliced onion and bell pepper, and stir to coat.",
     "Cover and cook on high for about 5 hours, until the chicken is tender.",
-    "Shred the chicken right in the pot and stir it into the sauce.",
-    "Add the broccoli and lay the uncooked ramen blocks on top. Pour in the chicken broth, cover and cook 15 to 20 minutes, until the noodles soften.",
-    "Toss everything together. Top with sriracha, Kewpie mayo, scallions and sesame seeds."
+    "Shred the chicken right in the pot with two forks and stir it back into the sauce.",
+    "Add the broccoli, lay the ramen cakes on top, and pour in the chicken broth.",
+    "Cover and cook 10 to 15 minutes more, until the noodles are soft, then toss everything together.",
+    "Serve topped with extra sriracha, a drizzle of Kewpie mayo, sesame seeds and scallions."
   ],
   "equipment": [
     "slow cooker"
   ],
   "tips": [
-    "Discard the ramen seasoning packets; the sauce is plenty salty.",
-    "Stir the noodles in once they soften so they don't clump."
+    "Skip the ramen seasoning packets; the sauce is already plenty salty.",
+    "Add the noodles at the end so they don't turn to mush."
   ],
-  "completeness": "thin",
-  "missing": "Most amounts weren't given in the video; the caption on TikTok may list them.",
-  "source_notes": "Ingredients and method from the voiceover and video stills; amounts and noodle timing are estimates.",
-  "needs_details": true,
+  "completeness": "partial",
+  "missing": "The video gave no amounts and no ramen count; the caption on TikTok doesn't list them either.",
+  "source_notes": "Ingredients and method from the voiceover and video stills; amounts estimated; half white onion added per household note.",
+  "needs_details": false,
   "photo": true,
   "source": {
     "url": "https://www.tiktok.com/t/ZPN4pu1bq/",
@@ -192,8 +202,9 @@
   },
   "added_by": "Jordan",
   "added_at": "2026-12-03T20:07:18Z",
-  "updated_at": "2026-12-03T20:07:18Z",
+  "updated_at": "2026-12-17T20:06:54Z",
   "issues": [
-    60
+    60,
+    66
   ]
 }

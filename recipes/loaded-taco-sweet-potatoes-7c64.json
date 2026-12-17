@@ -1,0 +1,239 @@
+{
+  "id": "loaded-taco-sweet-potatoes-7c64",
+  "title": "Loaded Taco Sweet Potatoes",
+  "summary": "Roasted sweet potatoes piled with spiced beef, fresh pico, guacamole and cotija.",
+  "servings": 4,
+  "total_minutes": 90,
+  "active_minutes": 30,
+  "difficulty": "Easy",
+  "difficulty_reason": "Roast, brown meat, chop pico; no tricky technique.",
+  "meal": [
+    "dinner"
+  ],
+  "cuisine": "Mexican",
+  "protein": "beef",
+  "cravings": [
+    "hearty",
+    "fresh",
+    "spicy",
+    "comfort"
+  ],
+  "ingredients": [
+    {
+      "item": "sweet potatoes",
+      "line": "2-3 sweet potatoes, halved lengthwise",
+      "group": "Sweet potatoes",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "avocado oil",
+      "line": "Avocado oil, for brushing",
+      "group": "Sweet potatoes",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "salt",
+      "line": "Salt",
+      "group": "Sweet potatoes",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "black pepper",
+      "line": "Black pepper",
+      "group": "Sweet potatoes",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "ground beef",
+      "line": "1 lb 80/20 ground beef",
+      "group": "Beef",
+      "aisle": "meat & seafood",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "water",
+      "line": "1/4 cup water",
+      "group": "Beef",
+      "aisle": "other",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "mild sauce",
+      "line": "1 tbsp mild hot sauce",
+      "group": "Beef",
+      "aisle": "international",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "garlic powder",
+      "line": "2 tsp garlic powder",
+      "group": "Beef",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "onion powder",
+      "line": "2 tsp onion powder",
+      "group": "Beef",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "chili powder",
+      "line": "2 tsp chili powder",
+      "group": "Beef",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "cumin",
+      "line": "1 tsp cumin",
+      "group": "Beef",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "chipotle powder",
+      "line": "1 tsp chipotle powder",
+      "group": "Beef",
+      "aisle": "spices",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "oregano",
+      "line": "1 tsp oregano",
+      "group": "Beef",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "smoked paprika",
+      "line": "1 tsp smoked paprika",
+      "group": "Beef",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "beef bouillon",
+      "line": "1/2 tsp beef bouillon powder",
+      "group": "Beef",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "roma tomatoes",
+      "line": "4 Roma tomatoes, diced",
+      "group": "Pico de gallo",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "red onion",
+      "line": "1 large red onion, diced",
+      "group": "Pico de gallo",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "cilantro",
+      "line": "1 bunch cilantro, chopped",
+      "group": "Pico de gallo",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "limes",
+      "line": "Juice of 1-2 limes",
+      "group": "Pico de gallo",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "guacamole",
+      "line": "Guacamole",
+      "group": "Toppings",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "cotija",
+      "line": "Cotija cheese, crumbled",
+      "group": "Toppings",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "jalapeños",
+      "line": "Sliced jalapeños",
+      "group": "Toppings",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "sour cream",
+      "line": "Chipotle sour cream (optional)",
+      "group": "Toppings",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    }
+  ],
+  "steps": [
+    "Heat the oven to 400°F and line a baking sheet with parchment.",
+    "Brush the cut sides of the sweet potatoes with oil, season with salt and pepper, and place cut-side down on the sheet.",
+    "Bake 60 to 75 minutes, until very tender.",
+    "Brown the ground beef in a skillet over medium-high heat, breaking it up, and drain excess grease.",
+    "Stir in the spices, bouillon, mild sauce and water, then simmer 3 to 5 minutes until the beef is coated.",
+    "Mix the tomatoes, red onion, cilantro, lime juice and salt for the pico, and adjust to taste.",
+    "Flip the potatoes and mash the centers gently with a fork to make room for toppings.",
+    "Fill with the beef, then top with pico, guacamole, cotija, jalapeños and chipotle sour cream."
+  ],
+  "equipment": [],
+  "tips": [
+    "Roast cut-side down for caramelized, slightly crisp edges."
+  ],
+  "completeness": "complete",
+  "missing": "",
+  "source_notes": "Ingredients and method from the creator's caption; stills confirm the steps.",
+  "needs_details": false,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPF6apcRV/",
+    "canonical_url": "https://tiktok.com/@thesapor/video/7718903784105200909",
+    "platform": "tiktok",
+    "author": "@thesapor",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-12-17T20:06:54Z",
+  "updated_at": "2026-12-17T20:06:54Z",
+  "issues": [
+    65
+  ]
+}
