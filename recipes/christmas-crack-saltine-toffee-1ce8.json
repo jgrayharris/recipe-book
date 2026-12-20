@@ -1,0 +1,101 @@
+{
+  "id": "christmas-crack-saltine-toffee-1ce8",
+  "title": "Christmas Crack Saltine Toffee",
+  "summary": "Buttery caramel over saltines, topped with melted chocolate; an easy, addictive holiday candy.",
+  "servings": 24,
+  "total_minutes": 90,
+  "active_minutes": 20,
+  "difficulty": "Easy",
+  "difficulty_reason": "Boil butter and sugar, pour, bake briefly, then top and chill.",
+  "meal": [
+    "dessert",
+    "snack"
+  ],
+  "cuisine": "American",
+  "protein": "none",
+  "cravings": [
+    "sweet",
+    "crispy"
+  ],
+  "ingredients": [
+    {
+      "item": "saltine crackers",
+      "line": "40 saltine crackers (about 1 sleeve)",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "butter",
+      "line": "1 cup butter",
+      "group": "",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "brown sugar",
+      "line": "1 cup packed brown sugar",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "vanilla extract",
+      "line": "1 tsp vanilla extract",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "semi-sweet chocolate chips",
+      "line": "2 cups semi-sweet chocolate chips",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "sprinkles",
+      "line": "Holiday sprinkles or crushed peppermint, for topping",
+      "group": "",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    }
+  ],
+  "steps": [
+    "Heat the oven to 400°F. Line a rimmed baking sheet with foil, then parchment, and arrange the saltines in a single layer.",
+    "Melt the butter and brown sugar in a saucepan over medium heat, then boil for 3 minutes, stirring constantly.",
+    "Stir in the vanilla and pour the toffee evenly over the crackers.",
+    "Bake 5 to 6 minutes, until bubbly.",
+    "Scatter the chocolate chips over the hot toffee, wait 2 minutes, then spread them smooth.",
+    "Add sprinkles, cool, then chill until firm, about 1 hour.",
+    "Break into pieces and store in an airtight container."
+  ],
+  "equipment": [],
+  "tips": [
+    "Stir constantly while the toffee boils so it doesn't scorch."
+  ],
+  "completeness": "thin",
+  "missing": "The page couldn't be read (blocked), so this is a typical version of the dish. Paste the recipe text into the card to get the exact amounts and method.",
+  "source_notes": "Written from the recipe's name in the link; nothing from the page itself.",
+  "needs_details": true,
+  "photo": false,
+  "source": {
+    "url": "https://www.momontimeout.com/christmas-crack-saltine-toffee-recipe/",
+    "canonical_url": "https://momontimeout.com/christmas-crack-saltine-toffee-recipe",
+    "platform": "web",
+    "author": "",
+    "title": ""
+  },
+  "added_by": "Lauren",
+  "added_at": "2026-12-20T21:52:38Z",
+  "updated_at": "2026-12-20T21:52:38Z",
+  "issues": [
+    73
+  ]
+}

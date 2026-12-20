@@ -1,0 +1,181 @@
+{
+  "id": "smoked-tri-tip-chimichurri-sandwich-c728",
+  "title": "Smoked Tri-Tip Chimichurri Sandwich",
+  "summary": "Smoky, seared tri-tip with bright chimichurri and melty provolone on a toasted baguette.",
+  "servings": 4,
+  "total_minutes": 120,
+  "active_minutes": 40,
+  "difficulty": "Moderate",
+  "difficulty_reason": "Needs a grill set up for indirect heat, a smoke-then-sear cook and a probe thermometer.",
+  "meal": [
+    "dinner",
+    "lunch"
+  ],
+  "cuisine": "American",
+  "protein": "beef",
+  "cravings": [
+    "hearty",
+    "cheesy",
+    "zesty"
+  ],
+  "ingredients": [
+    {
+      "item": "tri-tip",
+      "line": "1 tri-tip roast (about 2 lb), trimmed",
+      "group": "",
+      "aisle": "meat & seafood",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "olive oil",
+      "line": "Olive oil, as a binder",
+      "group": "",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "steak rub",
+      "line": "Steak rub (the creator used Black & Tan), to coat",
+      "group": "",
+      "aisle": "spices",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "cilantro",
+      "line": "1/2 cup finely chopped cilantro",
+      "group": "Chimichurri",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "parsley",
+      "line": "1/2 cup finely chopped parsley",
+      "group": "Chimichurri",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "garlic",
+      "line": "5 cloves garlic, minced",
+      "group": "Chimichurri",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "red wine vinegar",
+      "line": "2 tbsp red wine vinegar",
+      "group": "Chimichurri",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "lemon",
+      "line": "Juice of 1/2 lemon",
+      "group": "Chimichurri",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "salt",
+      "line": "1 tsp salt",
+      "group": "Chimichurri",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "black pepper",
+      "line": "1 tsp black pepper",
+      "group": "Chimichurri",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "crushed red pepper",
+      "line": "1 tsp crushed red pepper",
+      "group": "Chimichurri",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "olive oil",
+      "line": "1/4 cup olive oil",
+      "group": "Chimichurri",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "baguette",
+      "line": "1 baguette, split and toasted",
+      "group": "Sandwiches",
+      "aisle": "bakery",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "provolone",
+      "line": "8 slices provolone cheese (2 per sandwich)",
+      "group": "Sandwiches",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "mayonnaise",
+      "line": "Mayonnaise, for the top bun",
+      "group": "Sandwiches",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": true
+    }
+  ],
+  "steps": [
+    "Trim excess fat from the tri-tip, rub with olive oil and season all over. Let it sit out 30 to 45 minutes to come to room temperature.",
+    "Set up a charcoal or pellet grill for indirect cooking at 275°F with cherry wood.",
+    "Smoke the tri-tip for about 25 minutes, with a probe thermometer in the thickest part.",
+    "Meanwhile, hand-chop the herbs and stir together the chimichurri ingredients. Set aside.",
+    "When the tri-tip hits 125°F inside, move it over direct coals and sear 2 to 3 minutes per side.",
+    "Pull it at your doneness; the creator took it off at 132°F for medium rare.",
+    "Rest the meat 15 minutes, then slice thinly against the grain.",
+    "Pile the beef on a toasted baguette, spoon on plenty of chimichurri and top with 2 slices of provolone.",
+    "Melt the cheese with a torch or in the oven for a few minutes, add mayo to the top bun, then slice and serve."
+  ],
+  "equipment": [
+    "charcoal or pellet grill",
+    "probe thermometer",
+    "kitchen torch (optional)"
+  ],
+  "tips": [
+    "Slice against the grain so the tri-tip stays tender.",
+    "Pull the meat a few degrees under your target; it keeps cooking while it rests."
+  ],
+  "completeness": "partial",
+  "missing": "Roast size, rub amount and bread and cheese quantities weren't given. The rub is a store-bought blend.",
+  "source_notes": "Method and chimichurri from the caption; sandwich quantities estimated from the video.",
+  "needs_details": false,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPFUKqw3K/",
+    "canonical_url": "https://tiktok.com/@burnt_pellet_bbq/video/7205283025989520683",
+    "platform": "tiktok",
+    "author": "@burnt_pellet_bbq",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-12-20T21:52:38Z",
+  "updated_at": "2026-12-20T21:52:38Z",
+  "issues": [
+    72
+  ]
+}

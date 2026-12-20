@@ -1,0 +1,317 @@
+{
+  "id": "buttermilk-fried-chicken-tenders-04de",
+  "title": "Buttermilk Fried Chicken Tenders",
+  "summary": "Extra-crunchy, juicy tenders from a spiced buttermilk soak, with a cool dill-chive dipping sauce.",
+  "servings": 4,
+  "total_minutes": 330,
+  "active_minutes": 50,
+  "difficulty": "Moderate",
+  "difficulty_reason": "Deep frying at a steady 350°F plus a double dredge and a separate sauce.",
+  "meal": [
+    "dinner",
+    "snack"
+  ],
+  "cuisine": "American",
+  "protein": "chicken",
+  "cravings": [
+    "crispy",
+    "comfort",
+    "saucy"
+  ],
+  "ingredients": [
+    {
+      "item": "chicken tenderloins",
+      "line": "1 1/2 lb chicken tenderloins",
+      "group": "Marinade",
+      "aisle": "meat & seafood",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "buttermilk",
+      "line": "1 1/2 cups full-fat buttermilk",
+      "group": "Marinade",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "pickle juice",
+      "line": "2 tbsp pickle juice",
+      "group": "Marinade",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "hot sauce",
+      "line": "1-2 tbsp hot sauce",
+      "group": "Marinade",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "garlic powder",
+      "line": "1 tbsp garlic powder",
+      "group": "Marinade",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "onion powder",
+      "line": "1 tsp onion powder",
+      "group": "Marinade",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "smoked paprika",
+      "line": "1 tsp smoked paprika",
+      "group": "Marinade",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "cayenne pepper",
+      "line": "1/2 tsp cayenne pepper",
+      "group": "Marinade",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "salt",
+      "line": "Salt, to taste",
+      "group": "Marinade",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "all-purpose flour",
+      "line": "2 cups all-purpose flour",
+      "group": "Coating",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "cornstarch",
+      "line": "1/2 cup cornstarch",
+      "group": "Coating",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "baking powder",
+      "line": "1 tbsp baking powder",
+      "group": "Coating",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "garlic powder",
+      "line": "1 tbsp garlic powder",
+      "group": "Coating",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "onion powder",
+      "line": "2 tsp onion powder",
+      "group": "Coating",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "smoked paprika",
+      "line": "1 tbsp smoked paprika",
+      "group": "Coating",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "black pepper",
+      "line": "1 tsp freshly ground black pepper",
+      "group": "Coating",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "cayenne pepper",
+      "line": "1 tsp cayenne pepper",
+      "group": "Coating",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "salt",
+      "line": "Salt, to taste",
+      "group": "Coating",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "frying oil",
+      "line": "Neutral oil, for deep frying",
+      "group": "",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": true
+    },
+    {
+      "item": "mayonnaise",
+      "line": "1/2 cup mayonnaise",
+      "group": "Buttermilk sauce",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "buttermilk",
+      "line": "1/4 cup full-fat buttermilk",
+      "group": "Buttermilk sauce",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "sour cream",
+      "line": "2 tbsp sour cream",
+      "group": "Buttermilk sauce",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "dijon mustard",
+      "line": "1 tsp Dijon mustard",
+      "group": "Buttermilk sauce",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "honey",
+      "line": "1 tsp honey",
+      "group": "Buttermilk sauce",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "lemon juice",
+      "line": "1 tsp lemon juice",
+      "group": "Buttermilk sauce",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "garlic powder",
+      "line": "2 tsp garlic powder",
+      "group": "Buttermilk sauce",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "onion powder",
+      "line": "1/2 tsp onion powder",
+      "group": "Buttermilk sauce",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "worcestershire sauce",
+      "line": "1 tsp Worcestershire sauce",
+      "group": "Buttermilk sauce",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "dill",
+      "line": "1 tbsp finely chopped fresh dill",
+      "group": "Buttermilk sauce",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "chives",
+      "line": "1 tbsp finely chopped chives",
+      "group": "Buttermilk sauce",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "black pepper",
+      "line": "Freshly cracked black pepper, to taste",
+      "group": "Buttermilk sauce",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "salt",
+      "line": "Salt, to taste",
+      "group": "Buttermilk sauce",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    }
+  ],
+  "steps": [
+    "Whisk the buttermilk, pickle juice, hot sauce, garlic powder, onion powder, smoked paprika, cayenne and salt in a large bowl.",
+    "Add the chicken tenderloins and coat well. Cover and refrigerate at least 4 hours, preferably overnight.",
+    "Whisk the dipping sauce ingredients, folding in the dill and chives last. Season with salt and pepper and refrigerate for 30 minutes.",
+    "Combine the flour, cornstarch, baking powder, spices and salt for the coating in a shallow dish.",
+    "Lift each tender out of the marinade and dredge in the flour mixture, pressing firmly to coat.",
+    "For extra crunch, dip it back into the marinade and dredge in the flour a second time.",
+    "Set the coated tenders on a wire rack and rest 10 to 15 minutes.",
+    "Heat oil in a deep pot to 350°F. Fry the tenders in batches for 4 to 6 minutes, until golden and 165°F inside.",
+    "Drain on a wire rack, season lightly with salt, and serve hot with the sauce."
+  ],
+  "equipment": [
+    "deep pot or Dutch oven",
+    "wire rack",
+    "thermometer"
+  ],
+  "tips": [
+    "Press the flour on firmly and rest the tenders before frying so the crust stays put.",
+    "Keep the oil at 350°F and fry in batches; crowding drops the temperature and makes them greasy."
+  ],
+  "completeness": "complete",
+  "missing": "",
+  "source_notes": "Ingredients and method from the creator's caption; frying oil amount estimated.",
+  "needs_details": false,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPFUS9o54/",
+    "canonical_url": "https://tiktok.com/@iramsfoodstory/video/7717044440090660110",
+    "platform": "tiktok",
+    "author": "@iramsfoodstory",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-12-20T21:52:38Z",
+  "updated_at": "2026-12-20T21:52:38Z",
+  "issues": [
+    69
+  ]
+}

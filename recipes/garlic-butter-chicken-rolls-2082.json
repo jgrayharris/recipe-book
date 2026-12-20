@@ -1,0 +1,176 @@
+{
+  "id": "garlic-butter-chicken-rolls-2082",
+  "title": "Garlic Butter Chicken Rolls",
+  "summary": "Crisp, pan-fried tortilla rolls stuffed with creamy garlic chicken and stretchy mozzarella.",
+  "servings": 4,
+  "total_minutes": 40,
+  "active_minutes": 35,
+  "difficulty": "Easy",
+  "difficulty_reason": "Pan-cook the filling, roll tortillas and shallow-fry; nothing tricky.",
+  "meal": [
+    "dinner",
+    "snack"
+  ],
+  "cuisine": "American",
+  "protein": "chicken",
+  "cravings": [
+    "cheesy",
+    "crispy",
+    "comfort"
+  ],
+  "ingredients": [
+    {
+      "item": "chicken breast",
+      "line": "1 lb boneless, skinless chicken breast, diced",
+      "group": "Filling",
+      "aisle": "meat & seafood",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "onion powder",
+      "line": "1/2 tsp onion powder",
+      "group": "Filling",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "garlic powder",
+      "line": "1/2 tsp garlic powder",
+      "group": "Filling",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "paprika",
+      "line": "1/2 tsp paprika",
+      "group": "Filling",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "black pepper",
+      "line": "1/2 tsp black pepper",
+      "group": "Filling",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "salt",
+      "line": "Salt, to taste",
+      "group": "Filling",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "lemon juice",
+      "line": "Squeeze of lemon juice",
+      "group": "Filling",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "olive oil",
+      "line": "1 tbsp olive oil",
+      "group": "Filling",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": true
+    },
+    {
+      "item": "butter",
+      "line": "2 tbsp butter",
+      "group": "Filling",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "garlic",
+      "line": "4 cloves garlic, minced",
+      "group": "Filling",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "heavy cream",
+      "line": "1/2 cup heavy cream",
+      "group": "Filling",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "parsley",
+      "line": "2 tbsp finely chopped parsley",
+      "group": "Filling",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "flour tortillas",
+      "line": "4 large flour tortillas",
+      "group": "Rolls",
+      "aisle": "bakery",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "mozzarella",
+      "line": "1 1/2 cups shredded mozzarella",
+      "group": "Rolls",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "olive oil",
+      "line": "Olive oil, for pan-frying",
+      "group": "Rolls",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": true
+    }
+  ],
+  "steps": [
+    "Toss the diced chicken with the onion powder, garlic powder, paprika, black pepper, salt and a squeeze of lemon juice.",
+    "Heat olive oil and butter in a large skillet over medium-high heat and cook the chicken until golden, 5 to 6 minutes.",
+    "Stir in the garlic for 30 seconds, then pour in the heavy cream and simmer until thickened and coating the chicken.",
+    "Stir in the parsley and let the filling cool slightly.",
+    "Spoon the chicken down the middle of each tortilla and top with mozzarella.",
+    "Fold in the sides and roll up tightly.",
+    "Pan-fry the rolls in olive oil, seam side down first, until golden brown on all sides.",
+    "Serve warm with a dipping sauce."
+  ],
+  "equipment": [],
+  "tips": [
+    "Let the filling cool a bit so the tortillas don't tear when you roll.",
+    "Start each roll seam side down so it stays sealed."
+  ],
+  "completeness": "partial",
+  "missing": "The caption had no recipe, so the butter, tortilla, cheese and chicken amounts are estimates. The dipping sauce wasn't shown being made; paste in the caption or recipe if the creator posted it.",
+  "source_notes": "Seasoning and some amounts from on-screen text in the video; the rest estimated from what's shown.",
+  "needs_details": false,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPFUw7ayP/",
+    "canonical_url": "https://tiktok.com/@gisellecooks_/video/7719999987198823694",
+    "platform": "tiktok",
+    "author": "@gisellecooks_",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-12-20T21:52:38Z",
+  "updated_at": "2026-12-20T21:52:38Z",
+  "issues": [
+    70
+  ]
+}
