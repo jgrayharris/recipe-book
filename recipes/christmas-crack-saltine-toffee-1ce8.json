@@ -1,12 +1,12 @@
 {
   "id": "christmas-crack-saltine-toffee-1ce8",
   "title": "Christmas Crack Saltine Toffee",
-  "summary": "Buttery caramel over saltines, topped with melted chocolate; an easy, addictive holiday candy.",
+  "summary": "Buttery caramel and chocolate over salty crackers; an easy, crunchy holiday candy.",
   "servings": 24,
-  "total_minutes": 90,
+  "total_minutes": 150,
   "active_minutes": 20,
   "difficulty": "Easy",
-  "difficulty_reason": "Boil butter and sugar, pour, bake briefly, then top and chill.",
+  "difficulty_reason": "One pot and one pan; just watch the boil time.",
   "meal": [
     "dessert",
     "snack"
@@ -15,32 +15,33 @@
   "protein": "none",
   "cravings": [
     "sweet",
-    "crispy"
+    "crispy",
+    "comfort"
   ],
   "ingredients": [
     {
       "item": "saltine crackers",
-      "line": "40 saltine crackers (about 1 sleeve)",
+      "line": "35 saltine crackers (about 1 sleeve)",
       "group": "",
       "aisle": "pantry",
       "staple": false,
-      "estimated": true
+      "estimated": false
     },
     {
-      "item": "butter",
-      "line": "1 cup butter",
+      "item": "unsalted butter",
+      "line": "1 cup unsalted butter",
       "group": "",
       "aisle": "dairy & eggs",
       "staple": false,
-      "estimated": true
+      "estimated": false
     },
     {
       "item": "brown sugar",
-      "line": "1 cup packed brown sugar",
+      "line": "1 cup brown sugar, well packed",
       "group": "",
       "aisle": "pantry",
       "staple": false,
-      "estimated": true
+      "estimated": false
     },
     {
       "item": "vanilla extract",
@@ -48,42 +49,48 @@
       "group": "",
       "aisle": "pantry",
       "staple": false,
-      "estimated": true
+      "estimated": false
     },
     {
-      "item": "semi-sweet chocolate chips",
-      "line": "2 cups semi-sweet chocolate chips",
+      "item": "salt",
+      "line": "1/2 tsp kosher or sea salt",
+      "group": "",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "chocolate chips",
+      "line": "2 cups chocolate chips, milk or semi-sweet",
       "group": "",
       "aisle": "pantry",
       "staple": false,
-      "estimated": true
-    },
-    {
-      "item": "sprinkles",
-      "line": "Holiday sprinkles or crushed peppermint, for topping",
-      "group": "",
-      "aisle": "pantry",
-      "staple": false,
-      "estimated": true
+      "estimated": false
     }
   ],
   "steps": [
-    "Heat the oven to 400°F. Line a rimmed baking sheet with foil, then parchment, and arrange the saltines in a single layer.",
-    "Melt the butter and brown sugar in a saucepan over medium heat, then boil for 3 minutes, stirring constantly.",
-    "Stir in the vanilla and pour the toffee evenly over the crackers.",
-    "Bake 5 to 6 minutes, until bubbly.",
-    "Scatter the chocolate chips over the hot toffee, wait 2 minutes, then spread them smooth.",
-    "Add sprinkles, cool, then chill until firm, about 1 hour.",
-    "Break into pieces and store in an airtight container."
+    "Line a 10 x 15 inch jelly roll pan with nonstick foil, or heavy-duty foil coated with cooking spray. A silicone mat works too.",
+    "Heat the oven to 350°F.",
+    "Arrange the saltines in a single layer on the pan; a little leftover space is fine.",
+    "Melt the butter and brown sugar in a heavy 3-quart saucepan over medium-high heat, stirring frequently.",
+    "Bring to a boil and boil for 3 full minutes, stirring almost constantly (270°F to 290°F on a candy thermometer).",
+    "Off the heat, stir in the vanilla and salt.",
+    "Pour the caramel over the crackers and spread it evenly.",
+    "Bake for 5 minutes, until the caramel is bubbling vigorously.",
+    "Sprinkle on the chocolate chips, cover the pan with foil, and let sit 5 minutes.",
+    "Spread the melted chocolate with an offset spatula and add any toppings.",
+    "Let it set at room temperature until cool, or chill at least 2 hours.",
+    "Peel off the foil, then crack or cut into pieces. Store airtight in the fridge up to 1 week."
   ],
   "equipment": [],
   "tips": [
-    "Stir constantly while the toffee boils so it doesn't scorch."
+    "Use good chocolate like Guittard or Ghirardelli for the best results.",
+    "Stir almost constantly during the boil so the caramel doesn't scorch."
   ],
-  "completeness": "thin",
-  "missing": "The page couldn't be read (blocked), so this is a typical version of the dish. Paste the recipe text into the card to get the exact amounts and method.",
-  "source_notes": "Written from the recipe's name in the link; nothing from the page itself.",
-  "needs_details": true,
+  "completeness": "complete",
+  "missing": "",
+  "source_notes": "Recipe text pasted in by the household; the page itself couldn't be fetched and no images were attached.",
+  "needs_details": false,
   "photo": false,
   "source": {
     "url": "https://www.momontimeout.com/christmas-crack-saltine-toffee-recipe/",
@@ -94,8 +101,9 @@
   },
   "added_by": "Lauren",
   "added_at": "2026-12-20T21:52:38Z",
-  "updated_at": "2026-12-20T21:52:38Z",
+  "updated_at": "2026-12-20T21:57:16Z",
   "issues": [
-    73
+    73,
+    76
   ]
 }
