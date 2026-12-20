@@ -43,6 +43,14 @@ The chef is the Claude step that writes each recipe card. Pick one; you can swit
 **B. Scheduled routine on your Claude plan: no key and no extra bill; recipes show up at the next run.**
 Links still get prepped right away and wait in `queue/`. A Claude Code routine runs on the schedule you pick, writes the cards with the prompt in `pipeline/CHEF_ROUTINE.md`, and pushes them. Ask Claude Code to set it up with `/schedule`. It needs this repo connected to Claude on GitHub. The runs count toward your plan's usage.
 
+**The Cook now button (with B).** The app's Add page has a **Cook now** button that starts the routine straight away, so a new recipe is in the book about 10 minutes later. It needs a token for the routine, once:
+1. Go to claude.ai/code/routines, open **Recipe Book chef**, and tap **Edit**.
+2. In the **Trigger** row, tap **+**, choose **API**, then **Generate token**. Copy the token: it's shown only once.
+3. In the GitHub repo: **Settings → Secrets and variables → Actions → New repository secret**. Name `CHEF_ROUTINE_TOKEN`, then paste the token.
+4. The page also shows the routine's URL. If it isn't `https://api.anthropic.com/v1/claude_code/routines/trig_01VSAcqPFt2VXgS4rvvZkGUh/fire` (say you made a new routine), add a repository **variable** (Variables tab) named `CHEF_ROUTINE_URL` with the URL it shows.
+
+Each tap is one more routine run on your plan. Tapping it again while the chef is working does nothing extra. Without the token the button still shows, and the Kitchen answers with a note to set it up. **Regenerate** on the routine's page makes a new token and stops the old one, so update the secret if you do.
+
 ## 4. The app on each phone
 
 1. In **Safari**, open **https://jgrayharris.github.io/recipe-book/**.

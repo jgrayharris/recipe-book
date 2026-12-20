@@ -5,6 +5,7 @@ Commands (run from the repo's top folder):
   python pipeline/kitchen.py try <url> [--queue]        cook one link on this computer, without GitHub
   python pipeline/kitchen.py queue                       list links waiting for the scheduled chef
   python pipeline/kitchen.py finish <queue-id>           file the scheduled chef's card from queue/<id>/chef.json
+  python pipeline/kitchen.py call-chef                   answer the app's "Cook now" button: start the chef now
   python pipeline/kitchen.py index                       rebuild data/recipes.json
   python pipeline/kitchen.py site <folder>               assemble the website for GitHub Pages
   python pipeline/kitchen.py preview [port]              build the website and serve it on this computer
@@ -35,6 +36,7 @@ LABELS = {
     "cooking": ("f2c14e", "The kitchen is working on it"),
     "needs-chef": ("8ab4f8", "Prepped; waiting for the scheduled chef"),
     "failed": ("e2553d", "Something went wrong; see the comment"),
+    "chef-called": ("b392f0", "Cook now was tapped; the chef is writing the card"),
 }
 
 
@@ -426,6 +428,94 @@ def process(retry_failed: bool = False) -> None:
         handle_issue(gh, issue)
 
 
+# ---------- "Cook now": the app's button that calls the chef straight away ----------
+
+def cook_now_asks(issues: list[dict]) -> list[dict]:
+    """Open "Cook now" issues from the household (the app's Add page opens one)."""
+    return [i for i in issues if re.match(r"(?i)cook now\b", i["title"].strip())
+            and i.get("author_association") in ("OWNER", "MEMBER", "COLLABORATOR")]
+
+
+CHEF_BUSY_MINUTES = 20   # a chef called less than this long ago is still cooking (it takes about 2)
+
+
+def chef_busy(issue: dict, now: datetime | None = None) -> bool:
+    """True if Cook now already called the chef for this issue's link and it may still be cooking.
+
+    Labelling the issue "chef-called" is its last change until the chef's cards land, so
+    updated_at says when the chef was called.
+    """
+    if "chef-called" not in {l["name"] for l in issue.get("labels", [])}:
+        return False
+    called = datetime.strptime(issue["updated_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+    return ((now or datetime.now(timezone.utc)) - called).total_seconds() < CHEF_BUSY_MINUTES * 60
+
+
+def fire_chef(note: str) -> None:
+    """Start the scheduled chef routine now, through its API trigger (SETUP.md, step 3)."""
+    import requests
+
+    r = requests.post(os.environ["CHEF_ROUTINE_URL"], json={"text": note}, timeout=30, headers={
+        "Authorization": f"Bearer {os.environ['CHEF_ROUTINE_TOKEN']}",
+        "anthropic-version": "2023-06-01",
+        "anthropic-beta": "experimental-cc-routine-2026-04-01",
+    })
+    if r.status_code != 200:
+        why = {401: "the CHEF_ROUTINE_TOKEN secret is wrong or was replaced",
+               404: "there's no chef routine at CHEF_ROUTINE_URL",
+               429: "it was called too often; try again in a few minutes"}.get(r.status_code, r.text[:200])
+        raise RuntimeError(f"the chef answered {r.status_code}: {why}")
+
+
+def call_chef() -> None:
+    """Answer "Cook now" requests, then close them so the app knows they were heard.
+
+    GitHub Actions runs this after saving the run's prepped links to main, because the chef
+    works from a fresh copy of main: a link that isn't pushed yet would be invisible to it.
+    """
+    gh = GitHub()
+    issues = gh.open_issues()
+    asks = cook_now_asks(issues)
+    if not asks:
+        return
+    waiting = queue_items()
+    count = f"{len(waiting)} waiting {'recipe' if len(waiting) == 1 else 'recipes'}"
+    who = ", ".join(sorted({parse_body(a.get("body") or "")[1] or "someone" for a in asks}))
+    by_number = {i["number"]: i for i in issues}
+    heard = True
+    if not waiting:
+        note = "Nothing is waiting for the chef, so there was nothing to cook."
+    elif any(chef_busy(by_number.get(w.get("issue"), {})) for w in waiting):
+        # A second chef would redo the first one's recipes and the two pushes would collide.
+        note = ("👩‍🍳 The chef is already cooking. Once those recipes are in the book, "
+                "tap Cook now again for anything newer.")
+    elif not os.environ.get("CHEF_ROUTINE_TOKEN"):
+        heard = False
+        note = ("⚠️ Couldn't call the chef: this repo has no `CHEF_ROUTINE_TOKEN` secret yet (SETUP.md, step 3). "
+                f"The {count} will be written on the chef's next scheduled run.")
+    else:
+        try:
+            fire_chef(f"{who} tapped Cook now in the app. {count} in queue/.")
+        except Exception as e:  # tell the household in the app, and keep the recipes waiting
+            heard = False
+            note = (f"⚠️ Couldn't call the chef: {e}. Tap Cook now again in a bit; otherwise the "
+                    f"{count} will be written on the chef's next scheduled run.")
+        else:
+            note = f"👩‍🍳 Called the chef for the {count}. They'll be in the book in about 10 minutes."
+            try:  # the app shows these as "Chef's on it"; a miss here only changes that badge
+                gh.ensure_labels()
+                called = {w.get("issue") for w in waiting}
+                for issue in issues:
+                    if issue["number"] in called:
+                        gh.label(issue["number"], add=["chef-called"])
+            except Exception as e:
+                print(f"Called the chef, but couldn't label its issues: {e}")
+    print(note)
+    for a in asks:
+        gh.comment(a["number"], note)
+        gh.close(a["number"], completed=heard)
+
+
 # ---------- the website ----------
 
 def build_index(out: Path = DATA / "recipes.json") -> int:
@@ -476,6 +566,15 @@ def selftest() -> None:
     assert canonical_url("https://www.tiktok.com/@chef/photo/123?_r=1&_t=x") == "https://tiktok.com/@chef/video/123"
     urls, who, text = parse_body("https://x.com/a\nfrom: Lauren\nvia: email")
     assert urls == ["https://x.com/a"] and who == "Lauren" and text == "https://x.com/a"
+    # Cook now: only the household's own requests, whatever the capitals.
+    ask = {"title": "Cook now", "author_association": "OWNER"}
+    asks = cook_now_asks([ask, {**ask, "title": "cook NOW "}, {**ask, "author_association": "NONE"},
+                          {**ask, "title": "Add recipe"}, {**ask, "title": "Cookbook nowhere"}])
+    assert len(asks) == 2
+    noon = datetime(2026, 12, 20, 12, 0, tzinfo=timezone.utc)
+    called = {"labels": [{"name": "needs-chef"}, {"name": "chef-called"}], "updated_at": "2026-12-20T11:50:00Z"}
+    assert chef_busy(called, noon) and not chef_busy({**called, "updated_at": "2026-12-20T11:30:00Z"}, noon)
+    assert not chef_busy({**called, "labels": [{"name": "needs-chef"}]}, noon) and not chef_busy({}, noon)
     assert slugify("Crispy Gochujang Chicken!! 🔥") == "crispy-gochujang-chicken"
     good = load_json(ROOT / "pipeline" / "sample-card.json")
     assert check_schema(good) == [], check_schema(good)
@@ -523,6 +622,8 @@ def main(argv: list[str]) -> int:
             f"{i['qid']}  {i['url']}  images: {', '.join(i['images']) or 'none'}" for i in items))
     elif cmd == "finish":
         return finish(args[0], args[1] if len(args) > 1 else None)
+    elif cmd == "call-chef":
+        call_chef()
     elif cmd == "index":
         print(f"Indexed {build_index()} recipes")
     elif cmd == "site":

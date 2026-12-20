@@ -231,6 +231,8 @@ textarea:focus, .field:focus { border-color: var(--accent); }
 .state { font-size: 12px; font-weight: 800; padding: 3px 8px; border-radius: 9px; white-space: nowrap; background: var(--surface-2); }
 .state.failed { background: var(--accent-soft); color: var(--accent); }
 .state.cooking { background: var(--moderate-soft); color: var(--moderate); }
+.state.called { background: var(--easy-soft); color: var(--easy); }
+.btn.cook-now { margin-top: 16px; }
 .btn.paste { min-height: 64px; font-size: 19px; border-radius: 18px; margin-top: 6px; }
 .center { text-align: center; }
 .or { display: flex; align-items: center; gap: 12px; margin: 22px 0 12px; color: var(--muted); font-size: 13px; font-weight: 600; }

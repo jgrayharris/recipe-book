@@ -10,7 +10,7 @@
     7. Self-test        (open the app with ?test)
 */
 
-const APP_VERSION = '1.1';
+const APP_VERSION = '1.2';
 const DEFAULT_REPO = 'jgrayharris/recipe-book';
 const HOUSEHOLD = ['Jordan', 'Lauren'];
 // When the scheduled chef writes the cards. Set to '' if the repo gets an Anthropic API key
@@ -181,6 +181,26 @@ const fmtDate = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLoc
 const hostOf = url => { try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const findLinks = text =>[...new Set((String(text || '').match(/https?:\/\/[^\s<>"'()\[\]{}]+/gi) || []).map(u => u.replace(/[.,;:!?*]+$/, '')))];
 
+// Cook now: the Add page's button that starts the chef without waiting for its schedule.
+// The Kitchen labels a link "chef-called" when it does; that's the issue's last change until
+// the card lands, so updated_at says when. Matches CHEF_BUSY_MINUTES in pipeline/kitchen.py.
+const CHEF_BUSY_MIN = 20;
+const hasLabel = (i, name) => (i.labels || []).some(l => l.name === name);
+const chefBusy = (i, now = Date.now()) => hasLabel(i, 'chef-called') && now - Date.parse(i.updated_at) < CHEF_BUSY_MIN * 60000;
+
+/** What the Cook now button shows, from the kitchen's open issues.
+ *  `asking`: a Cook now request is open that the Kitchen hasn't answered yet. */
+function chefCall(items, asking, now = Date.now(), schedule = CHEF_SCHEDULE) {
+  const live = items.filter(i => !hasLabel(i, 'failed'));
+  if (!schedule || !live.length) return { show: false };
+  if (asking) return { show: true, busy: true, label: 'Calling the chef…', note: 'The kitchen is calling the chef. That takes a minute or two.' };
+  if (live.some(i => chefBusy(i, now))) return { show: true, busy: true, label: "👩‍🍳 The chef's on it", note: 'New recipes in about 10 minutes. Tap refresh to check.' };
+  if (live.some(i => hasLabel(i, 'chef-called'))) return { show: true, busy: false, label: 'Call the chef again', note: "The chef was called, but these haven't arrived yet." };
+  const prepping = live.some(i => !hasLabel(i, 'needs-chef'));
+  return { show: true, busy: false, label: '👩‍🍳 Cook now',
+    note: `Skip the wait: the chef writes ${live.length === 1 ? 'it' : 'them'} now, ready in about 10 minutes.${prepping ? ' Links still being prepped go too.' : ''}` };
+}
+
 /* ---------- 3. Data ---------- */
 
 const state = {
@@ -191,7 +211,8 @@ const state = {
   ticked: new Map(),          // recipe id -> Set of ingredient indexes ticked off (this visit only)
   madeForm: null,             // { id, stars, note } while the "we made it" form is open
   cookStep: 0,
-  queue: null,
+  queue: null,                // open "Add recipe" issues, or null until checked
+  asking: false,              // a "Cook now" request is waiting for the Kitchen
 };
 
 function normalizeHousehold(data) {
@@ -286,10 +307,16 @@ const gh = {
   },
   addRecipe: (url, text) => gh.call('POST', '/issues', { title: 'Add recipe', body: `${text || url}\nfrom: ${me() || 'someone'}\nvia: app` }),
   addDetails: (id, text) => gh.call('POST', '/issues', { title: `Add details: ${id}`, body: `${text}\nfrom: ${me() || 'someone'}\nvia: app` }),
-  async waiting() {
-    const issues = await this.call('GET', '/issues?state=open&per_page=50');
-    return issues.filter(i => !i.pull_request && /^add (recipe|details)/i.test(i.title));
+  /** What's in the kitchen: links waiting to become recipes, and whether Cook now was tapped. */
+  async kitchen() {
+    const issues = (await this.call('GET', '/issues?state=open&per_page=50')).filter(i => !i.pull_request);
+    return {
+      items: issues.filter(i => /^add (recipe|details)/i.test(i.title)),
+      // The repo is public: only the household's own requests count (the Kitchen ignores the rest).
+      asking: issues.some(i => /^cook now\b/i.test(i.title.trim()) && ['OWNER', 'MEMBER', 'COLLABORATOR'].includes(i.author_association)),
+    };
   },
+  cookNow: () => gh.call('POST', '/issues', { title: 'Cook now', body: `from: ${me() || 'someone'}\nvia: app` }),
   async retry(n) {
     await this.call('DELETE', `/issues/${n}/labels/failed`).catch(() => {});
     await this.call('PATCH', `/issues/${n}`, { state: 'closed' });
@@ -626,11 +653,13 @@ function renderAdd() {
     const names = i.labels.map(l => l.name);
     if (names.includes('failed')) return '<span class="state failed">Needs a retry</span>';
     if (names.includes('cooking')) return '<span class="state cooking">Cooking</span>';
+    if (chefBusy(i)) return `<span class="state called">Chef's on it</span>`;
     if (names.includes('needs-chef')) return '<span class="state">Waiting for the chef</span>';
     return '<span class="state">In line</span>';
   };
+  const call = q ? chefCall(q, state.asking) : { show: false };
   $view.innerHTML = `<div class="narrow">
-    <div class="page-head"><h1>Add recipes</h1><p>TikTok, Instagram, Reddit, YouTube or any recipe site. Each one is ready ${readyWhen()}.</p></div>
+    <div class="page-head"><h1>Add recipes</h1><p>TikTok, Instagram, Reddit, YouTube or any recipe site. Each one is ready ${readyWhen()}${CHEF_SCHEDULE ? ', or about 10 minutes after you tap <b>Cook now</b>' : ''}.</p></div>
     ${ready ? '' : `<div class="banner"><h3>Set up this phone first</h3><p>Adding recipes needs the setup code once.</p>
       <div class="row"><a class="btn primary" href="#/settings">Open settings</a><a class="btn" href="setup.html#connect">Show me how</a></div></div>`}
     <button class="btn primary block paste" data-act="paste-links"${ready ? '' : ' disabled'}>📋 Paste link and add</button>
@@ -645,6 +674,8 @@ function renderAdd() {
         q.map(i => `<div class="queue-row"><div style="min-width:0"><div class="u">${esc(findLinks(i.body)[0] || i.title)}</div>
           <a class="muted small" href="${esc(i.html_url)}" target="_blank" rel="noopener">details ↗</a></div>
           <div style="text-align:right">${stateLabel(i)}${i.labels.some(l => l.name === 'failed') ? `<br><button class="link-btn" data-act="retry" data-v="${i.number}">Retry</button>` : ''}</div></div>`).join('')}
+      ${call.show ? `<button class="btn primary block cook-now" data-act="cook-now"${call.busy ? ' disabled' : ''}>${call.label}</button>
+        <p class="muted small center">${call.note}</p>` : ''}
     </section>` : ''}
   </div>`;
   const links = document.getElementById('links');
@@ -656,7 +687,8 @@ function renderAdd() {
 }
 
 async function loadQueue() {
-  try { state.queue = await gh.waiting(); } catch (e) { state.queue = []; toast(`Couldn't check the kitchen: ${e.message}`); }
+  try { ({ items: state.queue, asking: state.asking } = await gh.kitchen()); }
+  catch (e) { state.queue = []; state.asking = false; toast(`Couldn't check the kitchen: ${e.message}`); }
   if (currentView() === 'add') renderAdd();
 }
 
@@ -721,7 +753,7 @@ async function sendLinks(button, links, withText = '', fromBox = false) {
     state.queue = null;
     const site = Object.entries(PLATFORMS).find(([k]) => hostOf(links[0]).includes(k))?.[1] || hostOf(links[0]);
     const what = links.length === 1 ? `Added your ${site} link` : `Sent ${sent} links`;
-    toast(`${what} 🍳 It'll be in the book ${readyWhen()}.`);
+    toast(CHEF_SCHEDULE ? `${what} 🍳 Tap Cook now below to have it in about 10 minutes.` : `${what} 🍳 It'll be in the book ${readyWhen()}.`);
   }
   renderAdd();
 }
@@ -823,6 +855,17 @@ const actions = {
   'send-links': (v, el) => sendFromBox(el),
   'paste-links': (v, el) => pasteAndSend(el),
   'refresh-queue': () => { state.queue = null; renderAdd(); },
+  'cook-now': async (v, el) => {
+    el.disabled = true;
+    el.textContent = 'Calling the chef…';
+    try {
+      // The other phone may have just tapped it: one request is enough.
+      if (!(await gh.kitchen()).asking) await gh.cookNow();
+      state.asking = true;
+      toast('Calling the chef 👩‍🍳 New recipes in about 10 minutes.');
+    } catch (e) { toast(`Couldn't call the chef: ${e.message}`); }
+    if (currentView() === 'add') renderAdd();
+  },
   retry: async v => { try { await gh.retry(Number(v)); toast('Sent back to the kitchen.'); } catch (e) { toast(`Couldn't retry: ${e.message}`); } state.queue = null; renderAdd(); },
   me: v => { store.set('me', v); renderSettings(); toast(`Hi, ${v}!`); },
   'save-token': () => {
@@ -964,6 +1007,16 @@ function selfTest() {
   t('waiting cards stay in the book', filterRecipes([a, s], f(), hh).length === 2);
   t('waiting cards skip the Easy filter', filterRecipes([a, s], { ...f(), difficulty: ['Easy'] }, hh).map(r => r.id).join() === 'a');
   t('waiting cards skip the fridge', fridgeRank([a, s], ['eggs']).every(x => x.r.id !== 's'));
+  const now = Date.parse('2026-12-20T12:00:00Z');
+  const link = (labels, minsAgo = 60) => ({ labels: labels.map(name => ({ name })), updated_at: new Date(now - minsAgo * 60000).toISOString() });
+  const cook = (items, asking = false, schedule = 'Mondays') => chefCall(items, asking, now, schedule);
+  t('cook now: hidden with nothing waiting', !cook([]).show && !cook([link(['failed'])]).show);
+  t('cook now: hidden with an API key (no schedule)', !cook([link(['needs-chef'])], false, '').show);
+  t('cook now: offered for a prepped link', cook([link(['needs-chef'])]).label.includes('Cook now') && !cook([link(['needs-chef'])]).busy);
+  t('cook now: offered while a link is still prepping', !cook([link(['cooking'])]).busy && cook([link([])]).note.includes('still being prepped'));
+  t('cook now: waits while the request is open', cook([link(['needs-chef'])], true).busy);
+  t('cook now: waits while the chef cooks', cook([link(['needs-chef', 'chef-called'], 5), link(['needs-chef'])]).busy);
+  t('cook now: call again once the chef is overdue', cook([link(['needs-chef', 'chef-called'], 30)]).label === 'Call the chef again');
   const passed = results.filter(r => r[1]).length;
   $view.innerHTML = `<div class="narrow"><div class="page-head"><h1>Self-test</h1><p>${passed} of ${results.length} passed</p></div>
     ${results.map(([n, ok]) => `<div class="queue-row"><span>${esc(n)}</span><span class="state ${ok ? '' : 'failed'}">${ok ? 'pass' : 'FAIL'}</span></div>`).join('')}</div>`;

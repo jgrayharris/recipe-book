@@ -1,6 +1,6 @@
 # Scheduled chef
 
-This is the prompt for the Claude Code routine that writes recipe cards, because the repo has no Anthropic API key. It runs Mondays and Thursdays at 20:00 UTC (noon Pacific in winter, 1pm in summer). Manage it at claude.ai/code/routines. Paste everything below the line into the routine.
+This is the prompt for the Claude Code routine that writes recipe cards, because the repo has no Anthropic API key. It runs Mondays and Thursdays at 20:00 UTC (noon Pacific in winter, 1pm in summer), and whenever someone taps **Cook now** in the app (the Kitchen starts it through the routine's API trigger: SETUP.md, step 3). Manage it at claude.ai/code/routines. Paste everything below the line into the routine.
 
 ---
 

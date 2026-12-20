@@ -1,6 +1,6 @@
 # Harris House Recipes
 
-A shared recipe book for Jordan and Lauren that fills itself. Share a TikTok, Instagram, Reddit or YouTube post (or any recipe site) to the **Recipe Book** Shortcut. After the chef's next run (Mondays and Thursdays at noon Pacific) it's a clean recipe card in the app: photo, shopping list, steps, time, and an Easy / Moderate / Professional label.
+A shared recipe book for Jordan and Lauren that fills itself. Share a TikTok, Instagram, Reddit or YouTube post (or any recipe site) to the **Recipe Book** Shortcut. After the chef's next run (Mondays and Thursdays at noon Pacific, or about 10 minutes after you tap **Cook now** on the app's Add page) it's a clean recipe card in the app: photo, shopping list, steps, time, and an Easy / Moderate / Professional label.
 
 **First time? Start with [SETUP.md](SETUP.md).**
 
@@ -22,6 +22,8 @@ A shared recipe book for Jordan and Lauren that fills itself. Share a TikTok, In
 The chef runs one of two ways, and both follow `pipeline/chef_instructions.md`:
 - **With `ANTHROPIC_API_KEY` set** (a repo secret), the Kitchen writes the card straight away.
 - **Without it**, the Kitchen preps the link into `queue/` and labels the issue `needs-chef`. A scheduled Claude Code routine (`pipeline/CHEF_ROUTINE.md`) writes the cards and pushes them. The next Kitchen run closes the issues.
+
+**Cook now.** With the scheduled routine, the app's Add page has a **Cook now** button for when you don't want to wait. It opens a "Cook now" issue. The Kitchen first saves any links it's still prepping, then starts the routine through its API trigger (`kitchen.py call-chef`, using the `CHEF_ROUTINE_TOKEN` secret) and closes the issue with what it did. The waiting links get a `chef-called` label, which the app shows as "Chef's on it". Setup is in SETUP.md, step 3.
 
 ## Folders
 

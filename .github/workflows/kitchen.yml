@@ -1,8 +1,8 @@
 # The kitchen: turns "Add recipe" issues into recipe cards, then updates the website.
 #
 # Runs when an issue is opened (the phone Shortcut, the app's Add page and the email
-# script all open one), when the scheduled chef pushes finished cards, once a day
-# to retry anything that failed, and by hand from the Actions tab.
+# script all open one; so does the app's Cook now button), when the scheduled chef pushes
+# finished cards, once a day to retry anything that failed, and by hand from the Actions tab.
 name: Kitchen
 
 on:
@@ -90,6 +90,16 @@ jobs:
             sleep $((attempt * 5))
           done
           echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # The app's Cook now button opens a "Cook now" issue. This step answers it by starting
+      # the chef routine at once. It comes after the save because the chef works from a fresh
+      # copy of main, so every prepped link has to be pushed first.
+      - name: Call the chef, if someone tapped Cook now
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CHEF_ROUTINE_TOKEN: ${{ secrets.CHEF_ROUTINE_TOKEN }}
+          CHEF_ROUTINE_URL: ${{ vars.CHEF_ROUTINE_URL || 'https://api.anthropic.com/v1/claude_code/routines/trig_01VSAcqPFt2VXgS4rvvZkGUh/fire' }}
+        run: python pipeline/kitchen.py call-chef
 
   website:
     needs: cook
