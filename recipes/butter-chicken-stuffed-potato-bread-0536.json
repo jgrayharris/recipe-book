@@ -1,0 +1,228 @@
+{
+  "id": "butter-chicken-stuffed-potato-bread-0536",
+  "title": "Butter Chicken Stuffed Potato Bread",
+  "summary": "Pan-fried mashed-potato buns stuffed with creamy butter chicken and melty cheese; crisp outside, gooey inside.",
+  "servings": 8,
+  "total_minutes": 100,
+  "active_minutes": 60,
+  "difficulty": "Moderate",
+  "difficulty_reason": "Sticky potato dough to shape and fill, plus a filling to cook and cool first.",
+  "meal": [
+    "dinner",
+    "snack"
+  ],
+  "cuisine": "Fusion",
+  "protein": "chicken",
+  "cravings": [
+    "cheesy",
+    "comfort",
+    "crispy",
+    "hearty"
+  ],
+  "ingredients": [
+    {
+      "item": "potatoes",
+      "line": "1 lb peeled potatoes (about 500 g unpeeled), cubed",
+      "group": "Dough",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "dried parsley",
+      "line": "1 tsp dried parsley",
+      "group": "Dough",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "salt",
+      "line": "5/6 tsp salt",
+      "group": "Dough",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "garlic powder",
+      "line": "2/3 tsp garlic powder",
+      "group": "Dough",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "eggs",
+      "line": "1 medium egg",
+      "group": "Dough",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "all-purpose flour",
+      "line": "1 3/4 cups all-purpose flour, plus more for dusting",
+      "group": "Dough",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "butter",
+      "line": "2 tbsp unsalted butter",
+      "group": "Chicken filling",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "chicken thighs",
+      "line": "1 1/4 lb chicken thighs, diced",
+      "group": "Chicken filling",
+      "aisle": "meat & seafood",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "cayenne pepper",
+      "line": "2/3 tsp cayenne pepper",
+      "group": "Chicken filling",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "garam masala",
+      "line": "1 2/3 tsp garam masala",
+      "group": "Chicken filling",
+      "aisle": "spices",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "ground cumin",
+      "line": "2/3 tsp ground cumin",
+      "group": "Chicken filling",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "garlic powder",
+      "line": "1 tsp garlic powder",
+      "group": "Chicken filling",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "black pepper",
+      "line": "1/3 tsp black pepper",
+      "group": "Chicken filling",
+      "aisle": "spices",
+      "staple": true,
+      "estimated": false
+    },
+    {
+      "item": "chicken bouillon",
+      "line": "1/2 chicken bouillon cube (or 1/2 tsp bouillon powder)",
+      "group": "Chicken filling",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "tomato paste",
+      "line": "2 tbsp tomato paste",
+      "group": "Chicken filling",
+      "aisle": "pantry",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "heavy cream",
+      "line": "1/2 cup heavy cream",
+      "group": "Chicken filling",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "shredded cheese",
+      "line": "2/3 cup grated cheese",
+      "group": "Chicken filling",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "kecap manis",
+      "line": "1 1/2 tsp kecap manis (sweet soy sauce) or honey",
+      "group": "Chicken filling",
+      "aisle": "international",
+      "staple": false,
+      "estimated": false
+    },
+    {
+      "item": "sliced cheese",
+      "line": "8 slices cheese, one per bun",
+      "group": "Assembly",
+      "aisle": "dairy & eggs",
+      "staple": false,
+      "estimated": true
+    },
+    {
+      "item": "cooking oil",
+      "line": "Oil or butter, for the skillet",
+      "group": "Assembly",
+      "aisle": "pantry",
+      "staple": true,
+      "estimated": true
+    },
+    {
+      "item": "chives",
+      "line": "Chopped chives, to serve (optional)",
+      "group": "To serve",
+      "aisle": "produce",
+      "staple": false,
+      "estimated": true
+    }
+  ],
+  "steps": [
+    "Boil the cubed potatoes in a large pot of water for 15 to 20 minutes, until fork-tender. Drain and let them steam dry for a few minutes.",
+    "Add the parsley, salt and garlic powder and mash until completely smooth. Mix in the egg, then add the flour and knead into a cohesive dough; a little sticky is fine as long as it holds its shape.",
+    "Melt the butter in a large skillet over medium-high heat. Add the chicken, cayenne, garam masala, cumin, garlic powder and pepper, and crumble in the bouillon. Cook 5 to 6 minutes, until golden brown.",
+    "Stir in the tomato paste and pour in the cream. Simmer 4 to 5 minutes until creamy and slightly thickened.",
+    "Stir in the shredded cheese and kecap manis (or honey). Let the filling cool completely.",
+    "Divide the dough into 8 pieces and roll into balls. With floured hands and surface, press or roll each into a flat square.",
+    "Lay a slice of cheese in the center of each square and top with about 1/3 cup of cooled filling.",
+    "Fold the bottom and top edges in, then fold the sides over to close into a neat parcel. Place seam side down on a parchment-lined tray.",
+    "Heat a lightly greased skillet over medium-low heat. Fry the buns 3 to 4 minutes per side until deep golden brown, and serve warm."
+  ],
+  "equipment": [
+    "large skillet"
+  ],
+  "tips": [
+    "Cool the filling completely before stuffing so the dough doesn't tear or go soggy.",
+    "Keep the heat medium-low so the buns brown without burning before the cheese melts."
+  ],
+  "completeness": "complete",
+  "missing": "",
+  "source_notes": "Ingredients and method from the creator's caption; the cheese slice amount and frying oil were not listed, so they are estimated. The audio transcript was unusable.",
+  "needs_details": false,
+  "photo": true,
+  "source": {
+    "url": "https://www.tiktok.com/t/ZPFxha1fT/",
+    "canonical_url": "https://tiktok.com/@kookmutsjes/video/7710606793319157025",
+    "platform": "tiktok",
+    "author": "@kookmutsjes",
+    "title": ""
+  },
+  "added_by": "Jordan",
+  "added_at": "2026-12-24T20:06:31Z",
+  "updated_at": "2026-12-24T20:06:31Z",
+  "issues": [
+    78
+  ]
+}
